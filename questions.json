@@ -1,0 +1,2992 @@
+[
+    {
+        "question": "Q1. How many programmable I/O ports does the Intel 8255 PPI contain?",
+        "options": [
+            "1",
+            "2",
+            "3",
+            "4"
+        ],
+        "answer": 2
+    },
+    {
+        "question": "Q2. In the Intel 8255, Port C can be split into two nibbles. How many bits does each nibble contain?",
+        "options": [
+            "2 bits",
+            "4 bits",
+            "6 bits",
+            "8 bits"
+        ],
+        "answer": 1
+    },
+    {
+        "question": "Q3. What is the full form of UART in serial communication?",
+        "options": [
+            "Universal Asynchronous Receiver Transmitter",
+            "Unified Asynchronous Register Transfer",
+            "Universal Analog Receiver Terminal",
+            "Unified Arithmetic Register Transfer"
+        ],
+        "answer": 0
+    },
+    {
+        "question": "Q4. The TIA/EIA-232-F standard defines a maximum cable length for reliable communication. What is it?",
+        "options": [
+            "5 metres",
+            "10 metres",
+            "15 metres",
+            "100 metres"
+        ],
+        "answer": 2
+    },
+    {
+        "question": "Q5. In the 8255 PPI, what is the purpose of writing to the Control Word Register (CWR)?",
+        "options": [
+            "To read data from Port A",
+            "To configure port directions and operating modes",
+            "To reset all ports to logic 0",
+            "To select the chip using address lines"
+        ],
+        "answer": 1
+    },
+    {
+        "question": "Q6. Which operating mode of the 8255 provides bidirectional data transfer with handshaking for Port A?",
+        "options": [
+            "Mode 0",
+            "Mode 1",
+            "Mode 2",
+            "Mode 3"
+        ],
+        "answer": 2
+    },
+    {
+        "question": "Q7. What is the main advantage of TIA/EIA-485-A over TIA/EIA-232-F in industrial environments?",
+        "options": [
+            "Higher baud rate limit only",
+            "Longer transmission distance (up to 1200 m) and multi-drop network support",
+            "Lower power consumption only",
+            "Simpler wiring with fewer conductors"
+        ],
+        "answer": 1
+    },
+    {
+        "question": "Q8. In TIA/EIA-232-F, logic 1 (MARK) is represented by which voltage level?",
+        "options": [
+            "+3 V to +15 V",
+            "-3 V to -15 V",
+            "0 V to +5 V",
+            "0 V to -5 V"
+        ],
+        "answer": 1
+    },
+    {
+        "question": "Q9. To configure the 8255 with Port A as input, Port B as output, and both halves of Port C as output in Mode 0, what control word should be written?",
+        "options": [
+            "80H",
+            "90H",
+            "8AH",
+            "98H"
+        ],
+        "answer": 1
+    },
+    {
+        "question": "Q10. An 8255 is connected to an 8085 at base address F8H. What is the address of the 8255 Control Word Register?",
+        "options": [
+            "F8H",
+            "F9H",
+            "FAH",
+            "FBH"
+        ],
+        "answer": 3
+    },
+    {
+        "question": "Q11. In a TIA/EIA-485-A network, the maximum number of unit loads (standard receivers/drivers) on a single bus segment is:",
+        "options": [
+            "8",
+            "16",
+            "32",
+            "64"
+        ],
+        "answer": 2
+    },
+    {
+        "question": "Q12. A UART is configured for 9600 baud, 8 data bits, 1 stop bit, no parity. What is the total number of bits per character frame?",
+        "options": [
+            "8",
+            "9",
+            "10",
+            "11"
+        ],
+        "answer": 2
+    },
+    {
+        "question": "Q13. Compare 8255 Mode 0 and Mode 1. Why is Mode 1 preferred for printer interfacing?",
+        "options": [
+            "Mode 1 allows faster data rates than Mode 0",
+            "Mode 1 provides strobed handshaking signals (OBF, ACK) ensuring data is accepted before the next byte is sent",
+            "Mode 0 does not support Port A",
+            "Mode 1 uses less power during idle periods"
+        ],
+        "answer": 1
+    },
+    {
+        "question": "Q14. Analyze the key electrical difference between TIA/EIA-232-F and TIA/EIA-485-A signaling:",
+        "options": [
+            "232-F uses differential signaling; 485-A uses single-ended signaling",
+            "232-F uses single-ended (unbalanced) signaling; 485-A uses differential (balanced) pair signaling",
+            "Both standards use identical electrical signaling methods",
+            "485-A uses TTL logic levels; 232-F uses differential signaling"
+        ],
+        "answer": 1
+    },
+    {
+        "question": "Q15. In the 8255 Bit Set/Reset (BSR) mode for Port C, which bit of the control word distinguishes BSR mode from the normal mode set operation?",
+        "options": [
+            "D7 = 1 indicates BSR mode",
+            "D7 = 0 indicates BSR mode",
+            "D0 = 1 indicates BSR mode",
+            "D3 = 0 indicates BSR mode"
+        ],
+        "answer": 1
+    },
+    {
+        "question": "Q16. Why does TIA/EIA-485-A require termination resistors at both ends of the cable?",
+        "options": [
+            "To limit current consumption of the transceivers",
+            "To match the cable's characteristic impedance and prevent signal reflections at cable terminations",
+            "To provide a current path for the bias network",
+            "To reduce the common-mode voltage on the bus"
+        ],
+        "answer": 1
+    },
+    {
+        "question": "Q17. A factory floor has 20 sensor nodes 800 m apart communicating with a central PLC. Which standard should be selected and why?",
+        "options": [
+            "TIA/EIA-232-F, because it supports multi-drop networks",
+            "TIA/EIA-485-A, because it supports multi-drop topology over 1200 m with differential noise immunity",
+            "TIA/EIA-232-F, because it operates at higher baud rates",
+            "Either standard performs identically over long distances"
+        ],
+        "answer": 1
+    },
+    {
+        "question": "Q18. Evaluate the best 8255 mode for interfacing an 8-bit ADC that requires a START pulse and a BUSY acknowledgment before data is read:",
+        "options": [
+            "Mode 0, because simple input is sufficient",
+            "Mode 1, because it provides strobed handshaking (STB and IBF) needed to synchronize with the ADC's BUSY signal",
+            "Mode 2, because bidirectional transfer is always better",
+            "BSR mode, because only single bits need to be controlled"
+        ],
+        "answer": 1
+    },
+    {
+        "question": "Q19. A designer must choose between a software UART (bit-banged in firmware) and a hardware UART IC. Which is more reliable for sustained 115200 baud communication and why?",
+        "options": [
+            "Software UART, because it is more flexible and does not require extra hardware",
+            "Hardware UART, because it uses dedicated baud-rate hardware and interrupt-driven buffering, ensuring accurate timing independent of CPU load",
+            "Both are equally reliable at all baud rates",
+            "Software UART, because it responds faster to incoming data"
+        ],
+        "answer": 1
+    },
+    {
+        "question": "Q20. Critically evaluate using TIA/EIA-232-F for a new industrial design versus TIA/EIA-485-A:",
+        "options": [
+            "TIA/EIA-232-F is always the better choice due to widespread legacy support",
+            "TIA/EIA-485-A is preferable for new industrial designs due to superior noise immunity, longer range, and multi-node support; 232-F should only be used for short-range legacy point-to-point connections",
+            "TIA/EIA-232-F is more noise immune due to its higher voltage swing",
+            "Both standards are equally suitable for all industrial applications"
+        ],
+        "answer": 1
+    },
+    {
+        "question": "Q21. What does USART stand for?",
+        "options": [
+            "Universal Synchronous/Asynchronous Receiver Transmitter",
+            "Unified Serial Analog Receiver Terminal",
+            "Universal Serial Address Register Transfer",
+            "Unified Synchronous Analog Relay Transmitter"
+        ],
+        "answer": 0
+    },
+    {
+        "question": "Q22. How many internal RAM locations does the Intel 8279 keyboard FIFO buffer hold?",
+        "options": [
+            "4",
+            "8",
+            "16",
+            "32"
+        ],
+        "answer": 1
+    },
+    {
+        "question": "Q23. Which word must be written to the Intel 8251 USART FIRST after a hardware reset?",
+        "options": [
+            "Command Word",
+            "Mode Word",
+            "Status Word",
+            "Data Word"
+        ],
+        "answer": 1
+    },
+    {
+        "question": "Q24. In the Intel 8279, how many 7-segment display digits can be directly controlled in a multiplexed scan?",
+        "options": [
+            "4",
+            "8",
+            "16",
+            "32"
+        ],
+        "answer": 1
+    },
+    {
+        "question": "Q25. In the Intel 8251 USART, what is the function of the TxRDY status bit?",
+        "options": [
+            "Indicates that a received byte is ready to be read by the CPU",
+            "Indicates that the transmit buffer is empty and ready to accept the next byte from the CPU",
+            "Signals a framing error in the last received character",
+            "Indicates that the baud rate generator is locked"
+        ],
+        "answer": 1
+    },
+    {
+        "question": "Q26. What is the purpose of the Intel 8279's Return Lines (RL0-RL7) in keyboard scanning?",
+        "options": [
+            "They drive the display digit segments",
+            "They are scanned inputs that the 8279 reads after asserting each scan line to detect which key is pressed",
+            "They provide the display multiplexing timing signals",
+            "They carry data from the CPU to the keyboard matrix"
+        ],
+        "answer": 1
+    },
+    {
+        "question": "Q27. In the Intel 8251 USART, what does the RxRDY signal indicate?",
+        "options": [
+            "The receiver is powered on and ready",
+            "A character has been completely received and is available in the receiver buffer register",
+            "The receiver clock is synchronized",
+            "The receiver has detected a break condition"
+        ],
+        "answer": 1
+    },
+    {
+        "question": "Q28. What advantage does the 8279 keyboard scanner offer over a CPU-polled keyboard matrix?",
+        "options": [
+            "The 8279 can scan a larger keyboard than software allows",
+            "The 8279 autonomously scans the keyboard and stores keystrokes in its FIFO, freeing the CPU from polling loops",
+            "The 8279 decodes key ASCII values automatically",
+            "The 8279 prevents electrical damage to the keyboard"
+        ],
+        "answer": 1
+    },
+    {
+        "question": "Q29. An 8251 USART is required to operate in asynchronous mode with 8 data bits, 2 stop bits, even parity, and a baud rate factor of x16. What is the Mode Word value?",
+        "options": [
+            "CEH",
+            "FEH",
+            "DAH",
+            "CFH"
+        ],
+        "answer": 1
+    },
+    {
+        "question": "Q30. To enable the 8251 USART transmitter and receiver after mode word configuration, which Command Word should be written?",
+        "options": [
+            "00H",
+            "01H",
+            "05H",
+            "37H"
+        ],
+        "answer": 2
+    },
+    {
+        "question": "Q31. In the Intel 8279, to program the chip for encoded scan keyboard with 8-character display (left entry), what is the correct command byte?",
+        "options": [
+            "00H",
+            "04H",
+            "08H",
+            "10H"
+        ],
+        "answer": 0
+    },
+    {
+        "question": "Q32. An 8279 system generates an IRQ when a key is pressed. To read the first key from the FIFO, the CPU must read from which 8279 register?",
+        "options": [
+            "Command/Status register",
+            "FIFO/Sensor RAM",
+            "Display RAM",
+            "Scan counter"
+        ],
+        "answer": 1
+    },
+    {
+        "question": "Q33. Compare the 8251 USART operating in synchronous mode versus asynchronous mode. What is the key operational difference?",
+        "options": [
+            "Synchronous mode requires a separate CLK line shared between transmitter and receiver; asynchronous mode uses start/stop bits to delimit each character",
+            "Asynchronous mode requires an external clock; synchronous mode uses start/stop bits",
+            "Both modes require identical hardware connections",
+            "Synchronous mode supports only half-duplex communication"
+        ],
+        "answer": 0
+    },
+    {
+        "question": "Q34. In the 8279, analyze the role of the SL0-SL3 scan lines in keyboard matrix scanning:",
+        "options": [
+            "They are input lines that sense key voltage levels",
+            "They sequentially select each row of the keyboard matrix; the 8279 reads the return lines after each assertion to detect key closures",
+            "They carry ASCII key codes to the CPU",
+            "They generate the display refresh clock"
+        ],
+        "answer": 1
+    },
+    {
+        "question": "Q35. Analyze why the 8251's overrun error (OE) flag indicates a serious communication problem:",
+        "options": [
+            "OE means the transmitter buffer was written twice without sending",
+            "OE indicates the CPU did not read the previous character before the next was fully received, causing data loss",
+            "OE signals that the parity check failed",
+            "OE means the baud rate clock is out of lock"
+        ],
+        "answer": 1
+    },
+    {
+        "question": "Q36. Why does the 8279 use multiplexed display scanning rather than driving all display digits simultaneously?",
+        "options": [
+            "Multiplexing increases display brightness",
+            "Multiplexing reduces the number of output pins and driver circuits needed; the human eye perceives persistence as continuous illumination",
+            "Multiplexing is required by the 7-segment LED electrical characteristics",
+            "Multiplexing reduces power consumption to zero"
+        ],
+        "answer": 1
+    },
+    {
+        "question": "Q37. Evaluate whether the 8251 USART is suitable for implementing a full-duplex RS-485 communication link:",
+        "options": [
+            "Yes, because the 8251 directly generates RS-485 differential signals",
+            "Yes, with an external RS-485 transceiver IC; the 8251 provides the USART framing while the transceiver handles differential line driving",
+            "No, the 8251 can only operate in simplex mode",
+            "No, because the 8251 operates only at TTL voltage levels and cannot be adapted"
+        ],
+        "answer": 1
+    },
+    {
+        "question": "Q38. Design an 8279-based system that alerts the CPU only when a key is pressed, avoiding continuous polling. Which feature of the 8279 enables this?",
+        "options": [
+            "The 8279 internal oscillator generates a periodic interrupt",
+            "The 8279 asserts its IRQ output pin whenever a valid key entry is stored in the FIFO, allowing the CPU to respond via an interrupt service routine",
+            "The 8279 sends a HALT signal to the CPU until a key is pressed",
+            "The 8279 uses a DMA channel to transfer key data to memory"
+        ],
+        "answer": 1
+    },
+    {
+        "question": "Q39. Critically evaluate the 8251 compared to a modern UART peripheral in an ARM microcontroller for a new product design:",
+        "options": [
+            "The 8251 is preferred because it is cheaper and more capable",
+            "The ARM's integrated UART peripheral is preferred - it operates at higher baud rates, integrates directly with DMA, requires no external chip, and reduces PCB area and cost",
+            "Both are equally suitable for all applications",
+            "The 8251 is preferred because it is more reliable than integrated UARTs"
+        ],
+        "answer": 1
+    },
+    {
+        "question": "Q40. A keypad + 7-segment display system must prevent debounce issues and key rollover. How does the 8279 address both problems?",
+        "options": [
+            "The 8279 relies entirely on software debouncing routines",
+            "The 8279 implements hardware debouncing by requiring a key to be stable across multiple scan cycles before registering, and supports N-key rollover for simultaneous key presses",
+            "The 8279 uses a monostable timer for debouncing",
+            "The 8279 simply ignores all keys pressed within 100 ms of the previous key"
+        ],
+        "answer": 1
+    },
+    {
+        "question": "Q41. How many independent 16-bit counters does the Intel 8254 Programmable Interval Timer contain?",
+        "options": [
+            "1",
+            "2",
+            "3",
+            "4"
+        ],
+        "answer": 2
+    },
+    {
+        "question": "Q42. What is the maximum count value that can be loaded into a single counter of the Intel 8254?",
+        "options": [
+            "255",
+            "1000",
+            "65535",
+            "65536"
+        ],
+        "answer": 3
+    },
+    {
+        "question": "Q43. In Intel 8254 Mode 3 (Square Wave Generator), the output waveform is:",
+        "options": [
+            "A single pulse on terminal count",
+            "A continuous square wave at half the programmed count frequency",
+            "A low-going pulse equal in width to one CLK period",
+            "A sawtooth waveform synchronized to the clock"
+        ],
+        "answer": 1
+    },
+    {
+        "question": "Q44. Which control register bit field in the 8254 Control Word selects which counter (0, 1, or 2) is being programmed?",
+        "options": [
+            "D1-D0 (Mode bits)",
+            "D3-D1 (Mode select)",
+            "D7-D6 (Counter select)",
+            "D5-D4 (Read/Write select)"
+        ],
+        "answer": 2
+    },
+    {
+        "question": "Q45. In the Intel 8254, what is the functional difference between Mode 0 (Interrupt on Terminal Count) and Mode 2 (Rate Generator)?",
+        "options": [
+            "Mode 0 generates a continuous signal; Mode 2 generates a single pulse",
+            "Mode 0 generates a single LOW-going pulse when count reaches zero and stops; Mode 2 automatically reloads the count and generates a continuous pulse train",
+            "Mode 2 generates a single pulse; Mode 0 is the continuous rate generator",
+            "Both modes behave identically but differ only in output polarity"
+        ],
+        "answer": 1
+    },
+    {
+        "question": "Q46. To use the 8254 to flash an LED at a regular interval, which mode is most appropriate?",
+        "options": [
+            "Mode 0 - Interrupt on Terminal Count",
+            "Mode 1 - Hardware Retriggerable One-Shot",
+            "Mode 3 - Square Wave Generator",
+            "Mode 4 - Software Triggered Strobe"
+        ],
+        "answer": 2
+    },
+    {
+        "question": "Q47. When the 8254 is programmed to control an LCD backlight brightness using PWM, which mode provides the most flexible duty cycle control?",
+        "options": [
+            "Mode 0",
+            "Mode 3 with variable count value",
+            "Mode 5 only",
+            "Mode 2"
+        ],
+        "answer": 1
+    },
+    {
+        "question": "Q48. Why is it necessary to write a Control Word to the 8254 BEFORE writing the count value to a counter?",
+        "options": [
+            "The control word powers on the counter oscillator",
+            "The control word specifies the counter number, operating mode, and whether to write a byte or word count, so the 8254 knows how to interpret the subsequent count bytes",
+            "The count register cannot be accessed without a prior control word cycle",
+            "The control word sets the clock input frequency for the selected counter"
+        ],
+        "answer": 1
+    },
+    {
+        "question": "Q49. An 8254 counter uses a 2 MHz input clock. What count value must be loaded to generate an output frequency of 1 kHz using Mode 3?",
+        "options": [
+            "500",
+            "1000",
+            "2000",
+            "4000"
+        ],
+        "answer": 2
+    },
+    {
+        "question": "Q50. To flash an LED connected to the OUT0 pin of an 8254 at 2 Hz using a 1 MHz clock in Mode 3, what count should be loaded?",
+        "options": [
+            "2000",
+            "250000",
+            "500000",
+            "1000000"
+        ],
+        "answer": 2
+    },
+    {
+        "question": "Q51. An 8254 is programmed in Mode 1 (One-Shot) to drive an LCD enable pulse. The CLK is 1 MHz and a 500 microsecond enable pulse is needed. What count value is required?",
+        "options": [
+            "50",
+            "500",
+            "5000",
+            "50000"
+        ],
+        "answer": 1
+    },
+    {
+        "question": "Q52. To program 8254 Counter 0 in Mode 3, reading/writing 16-bit count, binary counting, what is the Control Word?",
+        "options": [
+            "36H",
+            "76H",
+            "30H",
+            "16H"
+        ],
+        "answer": 0
+    },
+    {
+        "question": "Q53. Analyze why the 8254 Mode 3 (Square Wave) is preferred over Mode 0 for LED flashing applications:",
+        "options": [
+            "Mode 0 produces a square wave; Mode 3 produces a single pulse",
+            "Mode 3 continuously auto-reloads its count and toggles the output, requiring no CPU intervention after initialization; Mode 0 requires the CPU to restart it for each flash",
+            "Mode 3 uses less power than Mode 0",
+            "Mode 0 cannot drive an LED output"
+        ],
+        "answer": 1
+    },
+    {
+        "question": "Q54. In a timer-driven LCD application using the 8254, analyze how the timer can synchronize LCD data writes without CPU polling:",
+        "options": [
+            "The 8254 directly writes data to the LCD data register",
+            "The 8254 OUT signal, used as an interrupt input to the CPU, triggers an ISR that writes each character to the LCD at the correct timing interval",
+            "The 8254 GATE pin controls the LCD enable signal",
+            "The 8254 CWR is shared with the LCD controller"
+        ],
+        "answer": 1
+    },
+    {
+        "question": "Q55. Why must the 8254 be programmed with the full 16-bit count in two successive byte writes (LSB first, then MSB) when the Read/Write field = 11?",
+        "options": [
+            "The 8254 only accepts data in this specific order due to an internal sequence lock",
+            "The 8254 latches the count only after both bytes are received; writing LSB first then MSB ensures the 16-bit value is atomically loaded into the count register",
+            "The MSB must be written first for correct binary decrement",
+            "The 8254 does not support direct 16-bit bus access"
+        ],
+        "answer": 1
+    },
+    {
+        "question": "Q56. Compare using the 8254 for LED PWM brightness control versus direct GPIO toggling in software:",
+        "options": [
+            "Software toggling is more accurate and does not require additional hardware",
+            "The 8254 provides hardware-accurate PWM timing independent of CPU load; software toggling causes brightness variation when the CPU is busy handling other tasks",
+            "Both methods produce identical brightness accuracy",
+            "Software toggling is preferred because it uses fewer hardware resources"
+        ],
+        "answer": 1
+    },
+    {
+        "question": "Q57. Design a system using the 8254 to generate a 10 ms delay for an LCD initialization sequence on a 1 MHz clock. Which mode and count value should be used?",
+        "options": [
+            "Mode 0, count = 100",
+            "Mode 1, count = 10000",
+            "Mode 0, count = 10000",
+            "Mode 3, count = 5000"
+        ],
+        "answer": 2
+    },
+    {
+        "question": "Q58. Evaluate the trade-off between using 8254 Mode 2 (Rate Generator) versus Mode 3 (Square Wave) for generating the LCD Enable strobe signal:",
+        "options": [
+            "Mode 3 is always better for all LCD timing requirements",
+            "Mode 2 generates a narrow LOW pulse once per count cycle (useful as a brief LCD Enable strobe); Mode 3 generates a 50% duty cycle square wave that may hold Enable HIGH too long for some LCD controllers",
+            "Both modes produce identical output for LCD Enable purposes",
+            "Mode 2 cannot be used with LCD controllers"
+        ],
+        "answer": 1
+    },
+    {
+        "question": "Q59. Critically evaluate whether a single 8254 chip is sufficient to implement simultaneous LED flashing at 1 Hz and LCD refresh at 50 Hz:",
+        "options": [
+            "No, one counter handles both functions simultaneously",
+            "Yes, a single 8254 chip with 3 counters can handle both: Counter 0 for 1 Hz LED flash and Counter 1 for 50 Hz LCD refresh, with Counter 2 available for a third function",
+            "Two separate 8254 chips are required",
+            "The 8254 can only generate one frequency at a time"
+        ],
+        "answer": 1
+    },
+    {
+        "question": "Q60. A student proposes replacing the 8254 timer with a software delay loop for timing-critical industrial LED indicators. Evaluate the risks:",
+        "options": [
+            "Software delay loops are more accurate than hardware timers",
+            "Software delay loops depend on CPU clock speed and are disrupted by interrupts, causing variable LED timing; hardware 8254 timers maintain accurate timing independently of CPU activity, critical for industrial indicators",
+            "Both methods provide equal timing accuracy",
+            "Software loops are preferred because they are programmable"
+        ],
+        "answer": 1
+    },
+    {
+        "question": "Q61. What does MQTT stand for in IoT communication protocols?",
+        "options": [
+            "Message Queue Telemetry Transport",
+            "Managed Queue Transfer Terminal",
+            "Multi-Queue Transmission Technology",
+            "Modular Query Telemetry Transport"
+        ],
+        "answer": 0
+    },
+    {
+        "question": "Q62. In an ADC (Analog to Digital Converter), what does 'resolution' refer to?",
+        "options": [
+            "The maximum input voltage the ADC can measure",
+            "The number of discrete digital output codes (bits) the ADC uses to represent the input voltage range",
+            "The speed at which the ADC converts signals",
+            "The bandwidth of the input analog signal"
+        ],
+        "answer": 1
+    },
+    {
+        "question": "Q63. Which IoT protocol is specifically designed for constrained devices and uses UDP as its transport layer?",
+        "options": [
+            "MQTT",
+            "HTTP",
+            "CoAP",
+            "FTP"
+        ],
+        "answer": 2
+    },
+    {
+        "question": "Q64. In a DAC (Digital to Analog Converter), what is the output when all digital input bits are set to 1 (full scale)?",
+        "options": [
+            "0 V output",
+            "Half the reference voltage",
+            "The maximum output voltage equal to (Vref x (2^n - 1) / 2^n)",
+            "Exactly equal to the reference voltage Vref"
+        ],
+        "answer": 2
+    },
+    {
+        "question": "Q65. In MQTT, what is the role of the 'broker'?",
+        "options": [
+            "It is the end device that generates sensor data",
+            "It is a server that receives messages from publishers and forwards them to subscribers based on topic subscriptions",
+            "It is the protocol that defines message format",
+            "It is the client library installed on IoT devices"
+        ],
+        "answer": 1
+    },
+    {
+        "question": "Q66. What is the primary advantage of CoAP over HTTP for IoT sensor devices?",
+        "options": [
+            "CoAP supports larger payload sizes than HTTP",
+            "CoAP is a lightweight protocol with a compact binary header, low overhead, and UDP transport, reducing power and bandwidth consumption on constrained devices",
+            "CoAP provides stronger security than HTTP",
+            "CoAP is more widely supported than HTTP in web browsers"
+        ],
+        "answer": 1
+    },
+    {
+        "question": "Q67. In Successive Approximation ADC (SAR ADC), how does the conversion process work?",
+        "options": [
+            "It integrates the input voltage over time and measures the discharge time",
+            "It compares the input voltage against a sequence of binary-weighted reference voltages, determining each output bit from MSB to LSB one at a time",
+            "It counts clock pulses proportional to the input voltage",
+            "It directly maps the input voltage to a digital code using a resistor ladder"
+        ],
+        "answer": 1
+    },
+    {
+        "question": "Q68. In a DAC using an R-2R resistor ladder network, what determines the weight of each bit's contribution to the output voltage?",
+        "options": [
+            "The bit's position from the MSB, with each lower bit contributing half the voltage of the bit above it",
+            "All bits contribute equal voltage to the output",
+            "The LSB contributes the highest voltage",
+            "The contribution of each bit is determined by the clock frequency"
+        ],
+        "answer": 0
+    },
+    {
+        "question": "Q69. An 8-bit ADC has a reference voltage of 5 V. What is the voltage resolution (LSB value)?",
+        "options": [
+            "5 mV",
+            "10 mV",
+            "19.53 mV",
+            "39.06 mV"
+        ],
+        "answer": 2
+    },
+    {
+        "question": "Q70. A 10-bit DAC has a reference voltage of 3.3 V. What is the output voltage when the digital input is 512 (decimal)?",
+        "options": [
+            "1.5 V",
+            "1.6 V",
+            "1.65 V",
+            "3.3 V"
+        ],
+        "answer": 2
+    },
+    {
+        "question": "Q71. An MQTT temperature sensor publishes messages on the topic 'factory/zone1/temperature'. Which subscriber will receive these messages?",
+        "options": [
+            "A subscriber to 'factory/zone1/humidity'",
+            "A subscriber to 'factory/zone1/temperature'",
+            "A subscriber to 'factory/#' using wildcard",
+            "Both B and C"
+        ],
+        "answer": 3
+    },
+    {
+        "question": "Q72. A CoAP GET request is sent to coap://192.168.1.10/sensors/temp. What type of response does the server send for a successful read?",
+        "options": [
+            "200 OK with an HTTP header",
+            "2.05 Content with the temperature value in the payload",
+            "PUBLISH message to the broker",
+            "ACK with no payload"
+        ],
+        "answer": 1
+    },
+    {
+        "question": "Q73. Compare the publish-subscribe model of MQTT with the request-response model of HTTP for IoT sensor data collection:",
+        "options": [
+            "HTTP is more efficient for frequent sensor updates because it requires fewer connections",
+            "MQTT's publish-subscribe model allows sensors to push data only when it changes and multiple clients to receive it simultaneously, while HTTP requires each client to independently poll the server",
+            "HTTP and MQTT are functionally identical for IoT applications",
+            "MQTT requires more bandwidth than HTTP for the same data volume"
+        ],
+        "answer": 1
+    },
+    {
+        "question": "Q74. Analyze the effect of ADC quantization error on a temperature measurement system with an 8-bit ADC and 5 V reference measuring 0-100 degrees C:",
+        "options": [
+            "Quantization error is zero because digital systems are exact",
+            "The quantization step is 100/256 = 0.39 degrees C, meaning temperature readings have an inherent error of up to +/-0.2 degrees C due to rounding to the nearest digital code",
+            "Quantization error only affects measurements near the maximum temperature",
+            "Increasing sampling rate eliminates quantization error"
+        ],
+        "answer": 1
+    },
+    {
+        "question": "Q75. Why does CoAP include Confirmable (CON) and Non-Confirmable (NON) message types, and when should each be used?",
+        "options": [
+            "CON and NON are identical; the difference is only in header format",
+            "CON messages require an acknowledgment (reliable delivery, used for critical data); NON messages are sent without acknowledgment (used for periodic sensor readings where occasional loss is acceptable)",
+            "NON messages are acknowledged; CON messages are not",
+            "CON is for multicast; NON is for unicast only"
+        ],
+        "answer": 1
+    },
+    {
+        "question": "Q76. Analyze why a sample-and-hold circuit is required before an ADC for rapidly changing input signals:",
+        "options": [
+            "The sample-and-hold amplifies the signal to match the ADC input range",
+            "The sample-and-hold freezes the input voltage for the duration of the ADC conversion; without it, a rapidly changing input causes the ADC to convert a time-varying signal, producing aperture error",
+            "The sample-and-hold filters high-frequency noise before conversion",
+            "The sample-and-hold converts the analog signal to a current for ADC input"
+        ],
+        "answer": 1
+    },
+    {
+        "question": "Q77. Evaluate which IoT protocol (MQTT, HTTP, or CoAP) is most appropriate for a battery-powered soil moisture sensor transmitting data every 5 minutes:",
+        "options": [
+            "HTTP, because it is universally supported",
+            "MQTT with QoS 0 or CoAP NON messages are most appropriate; both have minimal overhead, small header sizes, and support for low-power constrained devices; HTTP's TCP overhead drains battery faster",
+            "HTTP, because it provides the most reliable delivery",
+            "All three protocols are equally power-efficient"
+        ],
+        "answer": 1
+    },
+    {
+        "question": "Q79. Design an IoT system for a smart factory that must transmit 50 sensors' temperature data to a dashboard every second. Which protocol architecture is most scalable?",
+        "options": [
+            "HTTP polling from each sensor to a central server",
+            "MQTT with all 50 sensors publishing to specific topics on a central broker; the dashboard subscribes to all topics using a wildcard; the broker handles routing, decoupling sensors from the dashboard",
+            "CoAP with direct unicast from each sensor to the dashboard",
+            "HTTP with each sensor maintaining a persistent TCP connection to the dashboard"
+        ],
+        "answer": 1
+    },
+    {
+        "question": "Q80. Critically evaluate the use of an R-2R ladder DAC implemented with discrete resistors versus a dedicated DAC IC (e.g., DAC0808) for industrial analog output generation:",
+        "options": [
+            "The R-2R ladder is always more accurate than a DAC IC",
+            "A dedicated DAC IC provides laser-trimmed resistors for precise bit weighting, on-chip output buffering, and guaranteed specifications; a discrete R-2R ladder introduces resistor tolerance errors, poor thermal tracking, and requires additional output buffering for industrial use",
+            "Both implementations have identical specifications",
+            "The R-2R ladder is preferred for all industrial applications due to simplicity"
+        ],
+        "answer": 1
+    },
+    {
+        "question": "Q81. In an industrial control system, which 8255 PPI mode provides handshaking signals necessary for reliable data transfer to a slow output device?",
+        "options": [
+            "Mode 0",
+            "Mode 1",
+            "Mode 2",
+            "BSR mode"
+        ],
+        "answer": 1
+    },
+    {
+        "question": "Q82. In industrial PLC systems, digital outputs that drive relays or solenoids typically require which type of interface IC?",
+        "options": [
+            "A direct connection to the microprocessor data bus",
+            "An optocoupler followed by a power driver (e.g., ULN2003) for electrical isolation and current amplification",
+            "A direct connection to the 8255 port pin",
+            "A pull-up resistor only"
+        ],
+        "answer": 1
+    },
+    {
+        "question": "Q83. Which standard serial interface is most commonly used for RS-485 multi-drop networks connecting industrial peripheral ICs?",
+        "options": [
+            "TIA/EIA-232-F",
+            "TIA/EIA-485-A",
+            "USB",
+            "I2C"
+        ],
+        "answer": 1
+    },
+    {
+        "question": "Q84. What is the primary function of a watchdog timer in an industrial microprocessor-based control system?",
+        "options": [
+            "To generate PWM signals for motor control",
+            "To reset the microprocessor if the software fails to periodically refresh the timer, recovering from software hangs or infinite loops",
+            "To measure the frequency of an external sensor signal",
+            "To synchronize data transfers between peripheral ICs"
+        ],
+        "answer": 1
+    },
+    {
+        "question": "Q85. Why is electrical isolation (using optocouplers) important when interfacing microprocessor peripheral ICs to industrial actuators?",
+        "options": [
+            "Optocouplers increase the switching speed of actuators",
+            "Optocouplers prevent high-voltage transients and ground noise from industrial equipment from damaging low-voltage microprocessor and peripheral IC circuitry",
+            "Optocouplers convert digital signals to analog",
+            "Optocouplers reduce the current consumption of the actuators"
+        ],
+        "answer": 1
+    },
+    {
+        "question": "Q86. In an industrial temperature control system, how does an ADC interface with the 8255 PPI to read a temperature sensor?",
+        "options": [
+            "The ADC output connects directly to the 8255 internal register",
+            "The ADC digital output is connected to an 8255 input port; the CPU issues a start-of-conversion command via an output port, waits for EOC (End of Conversion), then reads the digital value from the input port",
+            "The 8255 converts the ADC analog output internally",
+            "The ADC connects to the 8255 through a shared data bus without any handshaking"
+        ],
+        "answer": 1
+    },
+    {
+        "question": "Q87. What role does the Intel 8254 timer play in a motor speed control system?",
+        "options": [
+            "The 8254 directly drives the motor windings",
+            "The 8254 generates a PWM (Pulse Width Modulated) signal whose duty cycle controls the average voltage applied to the motor, thereby controlling its speed",
+            "The 8254 reads the motor's tachometer feedback",
+            "The 8254 counts motor pulses to measure current consumption"
+        ],
+        "answer": 1
+    },
+    {
+        "question": "Q88. In a multi-peripheral industrial system using 8255 and 8254, how is address decoding used to select individual peripheral ICs?",
+        "options": [
+            "All peripherals share the same chip select and are selected by data bus values",
+            "Address decoding logic (e.g., 74LS138 decoder) uses the upper address lines to generate unique active-LOW Chip Select signals for each peripheral IC",
+            "The CPU directly drives the CS pin of each peripheral sequentially",
+            "Address decoding is not needed if peripherals use different port modes"
+        ],
+        "answer": 1
+    },
+    {
+        "question": "Q89. In an 8085-based industrial system, three peripherals are mapped at I/O addresses 80H (8255), 84H (8254), and 88H (8279). What is the minimum number of address bits needed for decoding?",
+        "options": [
+            "2",
+            "3",
+            "4",
+            "8"
+        ],
+        "answer": 2
+    },
+    {
+        "question": "Q90. In an industrial analog output system, an 8-bit DAC (DAC0808) is connected to 8255 Port A in Mode 0. To output 2.5 V with a Vref of 5 V, what value should be written to Port A?",
+        "options": [
+            "64H",
+            "80H",
+            "7FH",
+            "FFH"
+        ],
+        "answer": 1
+    },
+    {
+        "question": "Q91. An industrial system uses 8254 Counter 0 in Mode 2 to generate a 100 Hz process control interrupt. The 8254 clock is 2 MHz. What count should be loaded?",
+        "options": [
+            "100",
+            "2000",
+            "20000",
+            "200000"
+        ],
+        "answer": 2
+    },
+    {
+        "question": "Q92. An 8279 keyboard is used for operator input in an industrial HMI. The 8279 IRQ is connected to the 8085 RST6.5 interrupt. What must the CPU do to acknowledge and read the keypress?",
+        "options": [
+            "Write to the 8279 command register to clear the IRQ",
+            "In the RST6.5 ISR, read the FIFO/Sensor RAM from the 8279 to retrieve the key code; the IRQ clears automatically when the FIFO is read",
+            "Reset the entire 8279 after each keypress",
+            "Toggle Port C of the 8255 to acknowledge the 8279 IRQ"
+        ],
+        "answer": 1
+    },
+    {
+        "question": "Q93. In an industrial system integrating 8255, 8254, and ADC, analyze the sequence of operations required to perform a 8-bit ADC conversion using 8255 handshaking:",
+        "options": [
+            "Read ADC directly without any control sequence",
+            "(1) Configure 8255 Port A as input, Port B as output. (2) Write START pulse via Port B. (3) Poll Port C or use interrupt to detect EOC (End of Conversion). (4) Read 8-bit digital result from Port A.",
+            "Configure 8254 to trigger ADC and read result from 8255 Port A directly",
+            "Write ADC value to 8255 Port A then read it back from Port B"
+        ],
+        "answer": 1
+    },
+    {
+        "question": "Q94. Analyze why using MQTT in an industrial IoT system for real-time alarm transmission requires QoS Level 1 or 2 rather than QoS 0:",
+        "options": [
+            "QoS 0 is the most reliable because it uses the least bandwidth",
+            "QoS 0 (fire-and-forget) does not guarantee delivery; industrial alarms require QoS 1 (at least once) or QoS 2 (exactly once) to ensure critical alert messages are definitely received by the SCADA system",
+            "QoS levels in MQTT do not affect message reliability",
+            "QoS 2 is not supported by industrial MQTT brokers"
+        ],
+        "answer": 1
+    },
+    {
+        "question": "Q95. In an industrial DAC-based analog output card using 8255 and DAC0808, analyze why the output amplifier requires a separate analog power supply rail:",
+        "options": [
+            "The digital power supply can power the analog output amplifier without any issues",
+            "Digital switching noise on the VCC rail couples into the analog output, causing spurious voltage variations; a separate, well-filtered analog supply eliminates this digital noise on the DAC output",
+            "The DAC0808 requires higher voltage than digital components",
+            "The output amplifier only works with AC power supplies"
+        ],
+        "answer": 1
+    },
+    {
+        "question": "Q96. Analyze the advantage of using an 8254 watchdog timer implemented using Mode 0 over a software-only watchdog in an industrial controller:",
+        "options": [
+            "Software watchdogs are more reliable than hardware watchdogs",
+            "A hardware 8254 watchdog loaded in Mode 0 generates a reset interrupt if the software fails to reload it; software-only watchdogs fail if the CPU hangs in an infinite loop since the software itself cannot service its own watchdog",
+            "Both approaches provide identical reliability",
+            "The 8254 watchdog works only in maximum mode systems"
+        ],
+        "answer": 1
+    },
+    {
+        "question": "Q97. Design an integrated industrial control system using 8255, 8254, 8279, ADC, and DAC for a temperature-controlled oven. Describe the role of each IC:",
+        "options": [
+            "All ICs perform the same function and are interchangeable",
+            "8255: interfaces ADC (temperature input) and DAC (heater output). 8254: generates precise timing for ADC sampling and heater PWM. 8279: provides operator keypad for setpoint entry and LCD display for temperature readout. ADC: converts thermocouple analog voltage. DAC: drives heater power controller.",
+            "Only the 8255 is needed; all other ICs are redundant",
+            "The 8279 controls the ADC; the 8254 controls the DAC"
+        ],
+        "answer": 1
+    },
+    {
+        "question": "Q98. Evaluate the impact of replacing legacy parallel peripheral ICs (8255, 8254) with a modern microcontroller's integrated peripherals in a new industrial design:",
+        "options": [
+            "Legacy parallel ICs should always be used for reliability",
+            "Modern microcontrollers integrate equivalent GPIO, timer, UART, and ADC functions on-chip, eliminating external ICs, reducing PCB size, lowering cost, and improving reliability by reducing component count and solder joints",
+            "Legacy ICs perform better than integrated peripherals",
+            "Integrated peripherals cannot replace parallel peripheral ICs in industrial applications"
+        ],
+        "answer": 1
+    },
+    {
+        "question": "Q99. Critically evaluate the selection of MQTT over CoAP for a large industrial plant with 500 sensors communicating over a reliable Ethernet backbone:",
+        "options": [
+            "CoAP is always better than MQTT for all industrial applications",
+            "MQTT over Ethernet is well-suited: the broker provides centralized management, QoS guarantees, topic-based organization for 500 sensors, and broad SCADA/cloud integration; CoAP's UDP basis is more suitable for constrained wireless devices where TCP overhead matters",
+            "Both are equally suitable without any trade-offs",
+            "HTTP is always the best choice for industrial Ethernet networks"
+        ],
+        "answer": 1
+    },
+    {
+        "question": "Q100. A legacy industrial system uses 8085 with 8255 and 8254 peripherals. Propose a migration strategy to an ARM Cortex-M4 microcontroller while maintaining backward compatibility with existing software interfaces:",
+        "options": [
+            "The migration is impossible because ARM and 8085 are incompatible",
+            "Use the ARM's GPIO to emulate the 8255 port interface via software register mapping; replace 8254 with ARM's hardware timers at equivalent addresses in a memory-mapped I/O scheme; port 8085 assembly to ARM Cortex-M4 C code with hardware abstraction layers for peripheral register access",
+            "Replace all peripheral ICs with the same 8085-family chips on the ARM board",
+            "The ARM cannot interface with any legacy peripheral IC"
+        ],
+        "answer": 1
+    },
+    {
+        "question": "Q1. How many bits wide is the data bus of the Intel 8051 microcontroller?",
+        "options": [
+            "4 bits",
+            "8 bits",
+            "16 bits",
+            "32 bits"
+        ],
+        "answer": 1
+    },
+    {
+        "question": "Q2. What is the size of the on-chip Program Memory (ROM) in the standard Intel 8051?",
+        "options": [
+            "1 KB",
+            "2 KB",
+            "4 KB",
+            "8 KB"
+        ],
+        "answer": 2
+    },
+    {
+        "question": "Q3. Which bit of the 8051 PSW (Program Status Word) is the Carry Flag?",
+        "options": [
+            "PSW.0",
+            "PSW.3",
+            "PSW.6",
+            "PSW.7"
+        ],
+        "answer": 3
+    },
+    {
+        "question": "Q4. How many register banks does the 8051 provide in its internal RAM?",
+        "options": [
+            "2",
+            "4",
+            "6",
+            "8"
+        ],
+        "answer": 1
+    },
+    {
+        "question": "Q5. In the 8051 PSW, what is the function of the AC (Auxiliary Carry) flag?",
+        "options": [
+            "It indicates carry from bit 7 during addition",
+            "It indicates carry out of bit 3 into bit 4, used for BCD arithmetic correction",
+            "It enables external interrupts",
+            "It selects the active register bank"
+        ],
+        "answer": 1
+    },
+    {
+        "question": "Q6. The 8051 PSW contains register bank select bits RS1 and RS0. Which register addresses correspond to Bank 2?",
+        "options": [
+            "00H–07H",
+            "08H–0FH",
+            "10H–17H",
+            "18H–1FH"
+        ],
+        "answer": 2
+    },
+    {
+        "question": "Q7. In the 8051, the stack grows upward in internal RAM. What is the initial (reset) value of the Stack Pointer (SP)?",
+        "options": [
+            "00H",
+            "07H",
+            "08H",
+            "FFH"
+        ],
+        "answer": 1
+    },
+    {
+        "question": "Q8. What is the role of the OV (Overflow) flag in the 8051 PSW?",
+        "options": [
+            "It indicates unsigned integer overflow beyond 255",
+            "It indicates signed integer overflow when the result is out of the -128 to +127 range",
+            "It indicates that the accumulator value is zero",
+            "It is set when an external interrupt is serviced"
+        ],
+        "answer": 1
+    },
+    {
+        "question": "Q9. After executing 'MOV A, #0FFH' followed by 'ADD A, #01H', what are the values of the CY and AC flags?",
+        "options": [
+            "CY=0, AC=0",
+            "CY=1, AC=0",
+            "CY=0, AC=1",
+            "CY=1, AC=1"
+        ],
+        "answer": 3
+    },
+    {
+        "question": "Q10. To select Register Bank 3 in the 8051, which bits of the PSW must be set?",
+        "options": [
+            "RS1=0, RS0=0",
+            "RS1=0, RS0=1",
+            "RS1=1, RS0=0",
+            "RS1=1, RS0=1"
+        ],
+        "answer": 3
+    },
+    {
+        "question": "Q11. What is the physical RAM address of register R5 when Bank 1 is active?",
+        "options": [
+            "05H",
+            "0DH",
+            "15H",
+            "1DH"
+        ],
+        "answer": 1
+    },
+    {
+        "question": "Q12. After a hardware RESET of the 8051, what is the value of the Program Counter (PC)?",
+        "options": [
+            "0000H",
+            "0003H",
+            "0100H",
+            "FFFFH"
+        ],
+        "answer": 0
+    },
+    {
+        "question": "Q13. Analyze why the 8051 stack is initialized to SP=07H rather than SP=00H after reset:",
+        "options": [
+            "00H-06H is reserved for SFRs and cannot be used as stack",
+            "SP=07H means the first PUSH saves data at 08H, which is the start of Register Bank 1, avoiding overwriting the default Bank 0 registers at 00H-07H",
+            "The stack grows downward from 07H toward 00H",
+            "07H is the highest address in internal RAM"
+        ],
+        "answer": 1
+    },
+    {
+        "question": "Q14. Compare the P (Parity) flag in the 8051 PSW with the Zero flag found in the 8085. What key difference exists?",
+        "options": [
+            "They are identical; 8051 renamed Zero to Parity",
+            "The 8051 P flag reflects the even parity of the Accumulator after every operation; the 8085 Zero flag is set only when the result is zero",
+            "The 8051 has no flag for detecting a zero result",
+            "Both flags perform exactly the same function in their respective processors"
+        ],
+        "answer": 1
+    },
+    {
+        "question": "Q15. In the 8051, switching register banks using RS1 and RS0 bits provides what practical advantage over saving/restoring registers?",
+        "options": [
+            "Register bank switching is slower but uses less code space",
+            "Register bank switching is instantaneous (two bit changes in PSW) whereas saving/restoring 8 registers requires 8 PUSH/POP instructions, significantly reducing interrupt service routine latency",
+            "Register bank switching is only useful for main program code, not ISRs",
+            "Both methods have identical execution time"
+        ],
+        "answer": 1
+    },
+    {
+        "question": "Q16. Analyze the consequence of the stack growing into the bit-addressable area (20H-2FH) in the 8051 internal RAM:",
+        "options": [
+            "No consequence; the stack and bit-addressable area coexist without conflict",
+            "PUSH operations will overwrite the bit-addressable RAM, corrupting bit variables used by the application program",
+            "The stack automatically skips the bit-addressable area",
+            "The 8051 generates a stack overflow exception"
+        ],
+        "answer": 1
+    },
+    {
+        "question": "Q17. Evaluate the best strategy for an ISR that uses all 8 working registers without disturbing the main program's register values:",
+        "options": [
+            "PUSH all registers onto the stack at the start of the ISR and POP them at the end",
+            "Switch to an unused register bank at ISR entry using PUSH PSW / MOV PSW,#xxH; restore on exit with POP PSW — providing instant context switch without individual register save/restore",
+            "Copy all registers to fixed RAM locations at ISR entry",
+            "Avoid using registers in ISRs; use only direct memory addresses"
+        ],
+        "answer": 1
+    },
+    {
+        "question": "Q18. Critically evaluate the limitation of the 8051 stack being confined to the 128-byte internal RAM:",
+        "options": [
+            "This is not a limitation because 128 bytes is always sufficient for any application",
+            "The stack shares internal RAM with register banks (00H-1FH), bit-addressable RAM (20H-2FH), and general-purpose RAM; deeply nested subroutines or ISRs can exhaust the available stack space, causing data corruption with no hardware protection",
+            "The 8051 stack can automatically extend into external RAM when internal RAM is full",
+            "The limitation only affects 8051 systems without external memory"
+        ],
+        "answer": 1
+    },
+    {
+        "question": "Q19. Design the PSW value needed to: select Register Bank 2, clear Carry, and ensure Even Parity is reflected. If Accumulator = 03H (odd parity), what PSW value should be written ignoring P (auto-set)?",
+        "options": [
+            "00H",
+            "10H",
+            "08H",
+            "18H"
+        ],
+        "answer": 1
+    },
+    {
+        "question": "Q20. Evaluate the significance of the 8051 having a bit-addressable PSW register compared to a non-bit-addressable flags register:",
+        "options": [
+            "Bit addressability provides no practical advantage for the PSW",
+            "Individual PSW flags (CY, AC, OV, RS0, RS1, P) can be set or cleared with single SETB/CLR instructions without affecting other flags, eliminating the need for read-modify-write byte operations and preventing race conditions in time-critical code",
+            "Bit addressability only benefits the Carry flag, not other PSW bits",
+            "Bit-addressable PSW registers are slower to access than non-bit-addressable registers"
+        ],
+        "answer": 1
+    },
+    {
+        "question": "Q21. What is the total size of the 8051 internal data RAM?",
+        "options": [
+            "64 bytes",
+            "128 bytes",
+            "256 bytes",
+            "512 bytes"
+        ],
+        "answer": 1
+    },
+    {
+        "question": "Q22. Which internal RAM address range of the 8051 is bit-addressable?",
+        "options": [
+            "00H – 0FH",
+            "10H – 1FH",
+            "20H – 2FH",
+            "30H – 7FH"
+        ],
+        "answer": 2
+    },
+    {
+        "question": "Q23. How many I/O ports does the standard 8051 microcontroller have?",
+        "options": [
+            "2",
+            "3",
+            "4",
+            "6"
+        ],
+        "answer": 2
+    },
+    {
+        "question": "Q24. Which 8051 pin is used to select between internal and external program memory access?",
+        "options": [
+            "RST",
+            "ALE",
+            "EA (External Access)",
+            "PSEN"
+        ],
+        "answer": 2
+    },
+    {
+        "question": "Q25. What is the purpose of the ALE (Address Latch Enable) signal in the 8051?",
+        "options": [
+            "It enables external interrupts",
+            "It provides a strobe signal to an external latch to demultiplex the lower address byte (A0-A7) from the multiplexed AD0-AD7 port 0 bus",
+            "It selects between internal and external memory",
+            "It resets the program counter to 0000H"
+        ],
+        "answer": 1
+    },
+    {
+        "question": "Q26. In the 8051, Port 0 differs from Ports 1, 2, and 3. What is the key structural difference?",
+        "options": [
+            "Port 0 operates only as an output port",
+            "Port 0 is an open-drain port with no internal pull-up resistors, requiring external pull-ups for general-purpose I/O use, and is multiplexed with the address/data bus in external memory systems",
+            "Port 0 has 16 pins instead of 8",
+            "Port 0 is exclusively used for serial communication"
+        ],
+        "answer": 1
+    },
+    {
+        "question": "Q27. What is the function of the PSEN (Program Store Enable) signal in the 8051?",
+        "options": [
+            "It enables the internal program ROM",
+            "It is an active-low output that strobes external program memory (EPROM) during instruction fetches, acting as the read enable for external code memory",
+            "It disables the external data memory",
+            "It provides a clock signal to external memory devices"
+        ],
+        "answer": 1
+    },
+    {
+        "question": "Q28. Which Special Function Register (SFR) controls the operating modes of the 8051 serial port?",
+        "options": [
+            "TCON",
+            "SCON",
+            "PCON",
+            "IP"
+        ],
+        "answer": 1
+    },
+    {
+        "question": "Q29. To configure P1.3 as output LOW without affecting other P1 pins, which instruction is correct?",
+        "options": [
+            "MOV P1, #F7H",
+            "CLR P1.3",
+            "SETB P1.3",
+            "MOV P1, #08H"
+        ],
+        "answer": 1
+    },
+    {
+        "question": "Q30. An 8051 reads an external data memory location at address 3000H using MOVX. Which control signals are activated?",
+        "options": [
+            "PSEN and RD",
+            "ALE, WR, and PSEN",
+            "ALE, P0 (address/data bus), P2 (upper address), and RD (active LOW)",
+            "EA and PSEN"
+        ],
+        "answer": 2
+    },
+    {
+        "question": "Q31. To initialize the 8051 Timer 0 in Mode 1 (16-bit timer) and start it running, which register values are required?",
+        "options": [
+            "TMOD = 01H, then set TR0 bit in TCON (TCON |= 10H)",
+            "TMOD = 00H, TCON = 01H",
+            "TMOD = 05H, TCON = 00H",
+            "TCON = 01H alone is sufficient"
+        ],
+        "answer": 0
+    },
+    {
+        "question": "Q32. What instruction is used to read bit P3.2 (INT0) into the Carry flag of the 8051?",
+        "options": [
+            "MOV C, P3.2",
+            "SETB P3.2",
+            "JB P3.2, label",
+            "MOV A, P3"
+        ],
+        "answer": 0
+    },
+    {
+        "question": "Q33. Analyze why Port 3 of the 8051 has alternate functions (RXD, TXD, INT0, INT1, T0, T1, WR, RD) in addition to general I/O:",
+        "options": [
+            "Port 3 alternate functions are optional and rarely used",
+            "Port 3 alternate functions are activated by on-chip peripherals (serial port, timers, interrupts, external memory interface); when these peripherals are enabled, Port 3 pins are automatically controlled by the peripheral, not the I/O latch",
+            "Port 3 alternate functions replace Port 0 when external memory is not used",
+            "Port 3 alternate functions are activated by writing specific values to PCON"
+        ],
+        "answer": 1
+    },
+    {
+        "question": "Q34. Compare accessing internal RAM (IRAM) at address 50H using 'MOV A, 50H' versus accessing external RAM at 0050H using 'MOVX A, @DPTR'. What is the key difference?",
+        "options": [
+            "Both access the same physical memory location",
+            "MOV A, 50H accesses internal 128-byte IRAM using the internal data bus in one machine cycle; MOVX accesses external RAM through the multiplexed AD bus with ALE and RD signals, taking more cycles and requiring external hardware",
+            "MOVX is faster because it uses DMA",
+            "MOV A, 50H accesses external memory; MOVX accesses internal RAM"
+        ],
+        "answer": 1
+    },
+    {
+        "question": "Q35. Analyze the role of the IP (Interrupt Priority) SFR in an 8051 system with simultaneous Timer 0 and INT0 interrupts:",
+        "options": [
+            "IP has no effect on interrupt handling order",
+            "IP assigns each interrupt source to high or low priority; if both fire simultaneously, the high-priority source is serviced first; a high-priority ISR can also preempt a running low-priority ISR (nested interrupts)",
+            "IP only affects the serial port interrupt",
+            "IP disables lower-priority interrupts permanently"
+        ],
+        "answer": 1
+    },
+    {
+        "question": "Q36. Why does the 8051 require an external address latch (e.g., 74LS373) when accessing external memory but not when accessing internal memory?",
+        "options": [
+            "External memory is slower and requires the latch for timing",
+            "Port 0 multiplexes the lower address byte and data on the same pins; ALE pulses the latch to capture the address before Port 0 transitions to carry data; internal memory uses separate internal address and data paths requiring no demultiplexing",
+            "The latch is required to boost the current drive capability of Port 0",
+            "External memory uses a 16-bit bus that requires the latch for bus width conversion"
+        ],
+        "answer": 1
+    },
+    {
+        "question": "Q37. Evaluate the best approach to prevent stack overflow in an 8051 application with deep subroutine nesting and multiple ISRs:",
+        "options": [
+            "Increase the oscillator frequency to reduce subroutine execution time",
+            "Initialize SP to a value above the bit-addressable and register bank areas (e.g., SP = 4FH), carefully calculate maximum stack depth for all nested calls and ISRs, and allocate sufficient general RAM above SP; use register bank switching in ISRs to minimize stack pushes",
+            "Use only inline code and avoid subroutines entirely",
+            "Use external memory for the stack by modifying MOVX instructions"
+        ],
+        "answer": 1
+    },
+    {
+        "question": "Q38. Critically evaluate the impact of setting EA = 0 (external memory) on the 8051 I/O port availability:",
+        "options": [
+            "No impact; all four ports remain fully available for I/O",
+            "With EA=0 and external memory accesses active: Port 0 is fully consumed by the multiplexed AD0-AD7 bus; Port 2 carries the upper address A8-A15; Port 3 bits P3.6 (WR) and P3.7 (RD) are consumed — leaving only Port 1 and remaining Port 3 bits for general I/O",
+            "Only Port 0 is affected; Ports 1, 2, and 3 remain fully available",
+            "All ports become unavailable when EA=0"
+        ],
+        "answer": 1
+    },
+    {
+        "question": "Q39. Design an 8051 system to blink an LED connected to P1.0 at 1 Hz using Timer 0. Outline the key configuration steps:",
+        "options": [
+            "Use software delay loops only; timers are unnecessary for simple LED blinking",
+            "(1) Set TMOD = 01H (Timer 0, Mode 1, 16-bit). (2) Load TH0:TL0 with count for 50 ms delay. (3) Set TR0 (TCON.4) to start. (4) Poll TF0 (TCON.5); when set, complement P1.0 (CPL P1.0), clear TF0, reload count, repeat 10 times for 500 ms ON and 500 ms OFF.",
+            "Connect LED to P3.5 (T1) and use timer external clock mode",
+            "Use SCON to generate a 1 Hz square wave output"
+        ],
+        "answer": 1
+    },
+    {
+        "question": "Q40. Evaluate why the 8051 SFR space (80H-FFH) overlaps with the upper 128 bytes of RAM in 8052, and how the 8052 resolves this conflict:",
+        "options": [
+            "The 8052 does not have upper 128 bytes of RAM; the SFRs use all of 80H-FFH",
+            "In the 8052, the upper 128 bytes of RAM and SFRs share the same address range (80H-FFH) but are distinguished by the addressing mode: direct addressing accesses SFRs; indirect addressing (via @R0 or @R1) accesses the upper RAM, eliminating any ambiguity",
+            "The conflict is resolved by a chip-select pin that switches between SFR and RAM access",
+            "The 8052 uses a separate 16-bit address for SFRs to avoid the conflict"
+        ],
+        "answer": 1
+    },
+    {
+        "question": "Q41. Which 8051 addressing mode encodes the operand value directly within the instruction opcode bytes?",
+        "options": [
+            "Register addressing",
+            "Direct addressing",
+            "Immediate addressing",
+            "Indexed addressing"
+        ],
+        "answer": 2
+    },
+    {
+        "question": "Q42. In the 8051, which instruction is used to call a subroutine that can be located anywhere in the full 64 KB program memory?",
+        "options": [
+            "ACALL",
+            "LCALL",
+            "SJMP",
+            "RET"
+        ],
+        "answer": 1
+    },
+    {
+        "question": "Q43. Which 8051 instruction decrements a register and jumps if the result is not zero?",
+        "options": [
+            "JNZ",
+            "CJNE",
+            "DJNZ",
+            "JNC"
+        ],
+        "answer": 2
+    },
+    {
+        "question": "Q44. What is the assembler directive used in 8051 assembly to define a constant byte value in program memory?",
+        "options": [
+            "EQU",
+            "DB (Define Byte)",
+            "DS",
+            "DW"
+        ],
+        "answer": 1
+    },
+    {
+        "question": "Q45. What is the functional difference between 'MOV A, 30H' (direct addressing) and 'MOV A, @R0' (register indirect addressing) when R0 = 30H?",
+        "options": [
+            "Both instructions produce identical results in all cases",
+            "MOV A, 30H fetches the byte at fixed IRAM address 30H; MOV A, @R0 fetches the byte at the address contained in R0 (also 30H in this case) — indirect addressing allows dynamic address computation at runtime",
+            "Direct addressing is faster; indirect is used only for external RAM",
+            "MOV A, 30H reads from code memory; MOV A, @R0 reads from data memory"
+        ],
+        "answer": 1
+    },
+    {
+        "question": "Q46. The 8051 instruction 'MOVC A, @A+DPTR' uses indexed addressing. What does this instruction accomplish?",
+        "options": [
+            "It moves A into the address pointed by DPTR",
+            "It reads a byte from CODE MEMORY at address (A+DPTR) into the Accumulator, used for look-up table access in program ROM",
+            "It moves data from external RAM at address DPTR into A",
+            "It computes A + DPTR and stores the sum in A"
+        ],
+        "answer": 1
+    },
+    {
+        "question": "Q47. What is the maximum relative jump displacement achievable with the SJMP (Short Jump) instruction in 8051?",
+        "options": [
+            "+127 / -128 bytes from the next instruction address",
+            "+255 / -256 bytes from the current address",
+            "2 KB range from the current 2 KB page",
+            "Full 64 KB range"
+        ],
+        "answer": 0
+    },
+    {
+        "question": "Q48. In 8051 assembly, what does the instruction 'XCH A, 40H' accomplish?",
+        "options": [
+            "Adds the contents of address 40H to the Accumulator",
+            "Exchanges (swaps) the full byte contents of the Accumulator with the byte at internal RAM address 40H",
+            "Copies the Accumulator into address 40H without modifying A",
+            "Clears both A and address 40H to zero"
+        ],
+        "answer": 1
+    },
+    {
+        "question": "Q49. Write the instruction sequence to add the value at IRAM address 50H to the value at IRAM address 51H and store the result at address 52H:",
+        "options": [
+            "MOV A, 50H / ADD A, 51H / MOV 52H, A",
+            "ADD 50H, 51H / MOV 52H, A",
+            "MOV A, #50H / ADD A, #51H / MOV 52H, A",
+            "MOVX A, @50H / ADD A, 51H / MOV 52H, A"
+        ],
+        "answer": 0
+    },
+    {
+        "question": "Q50. An 8051 program must implement a loop that executes exactly 200 times. Which DJNZ sequence is correct?",
+        "options": [
+            "MOV R0, #200 / LOOP: NOP / DJNZ R0, LOOP",
+            "MOV R0, #0C8H / LOOP: NOP / DJNZ R0, LOOP",
+            "Both A and B are correct (200 decimal = C8H)",
+            "MOV R0, #01H / LOOP: INC R0 / CJNE R0, #201, LOOP"
+        ],
+        "answer": 2
+    },
+    {
+        "question": "Q51. To access element at index 5 of a look-up table starting at label TABLE in code memory, which instruction pair is correct?",
+        "options": [
+            "MOV DPTR, #TABLE / MOV A, #05H / MOVC A, @A+DPTR",
+            "MOV DPTR, #TABLE / MOVX A, @DPTR",
+            "MOV R0, #TABLE / MOV A, @R0+5",
+            "LDA TABLE+5"
+        ],
+        "answer": 0
+    },
+    {
+        "question": "Q52. What is the result of executing 'SWAP A' when A = 3FH?",
+        "options": [
+            "A = 3FH (no change)",
+            "A = FCH",
+            "A = F3H",
+            "A = C3H"
+        ],
+        "answer": 2
+    },
+    {
+        "question": "Q53. Analyze why LCALL and ACALL instructions produce different program sizes and what determines which to use:",
+        "options": [
+            "LCALL is always preferred because it can reach more addresses",
+            "ACALL is a 2-byte instruction (11-bit address, calls within same 2 KB page) while LCALL is a 3-byte instruction (16-bit address, full 64 KB range); use ACALL for local calls to save 1 byte per call when the target is within 2 KB; LCALL for any target",
+            "ACALL is deprecated; only LCALL should be used in modern 8051 code",
+            "Both instructions are identical in encoding size and target range"
+        ],
+        "answer": 1
+    },
+    {
+        "question": "Q54. Compare 'MOVX A, @R0' and 'MOVX A, @DPTR' for accessing external RAM. What is the key difference in addressable range?",
+        "options": [
+            "Both access the same address range; they are fully interchangeable",
+            "MOVX A, @R0 uses only 8-bit address in R0 (P2 provides upper byte if set), limiting practical access to 256 bytes per P2 value; MOVX A, @DPTR uses the full 16-bit DPTR, directly addressing the complete 64 KB external data memory space",
+            "MOVX A, @R0 accesses internal RAM; MOVX A, @DPTR accesses external RAM",
+            "MOVX A, @DPTR can only access the first 256 bytes of external memory"
+        ],
+        "answer": 1
+    },
+    {
+        "question": "Q55. In 8051 assembly, analyze the difference between 'JZ label' and 'CJNE A, #00H, label' for detecting a zero value in A:",
+        "options": [
+            "They are functionally identical in all situations",
+            "JZ branches if A = 0 (no flags changed); CJNE branches if A is NOT equal to 00H (and sets CY based on comparison) — they are logical inverses; additionally CJNE sets the Carry flag while JZ does not affect any flags",
+            "JZ tests the Zero flag from a previous operation; CJNE directly tests A",
+            "JZ can only be used after arithmetic instructions; CJNE works after any instruction"
+        ],
+        "answer": 1
+    },
+    {
+        "question": "Q56. Analyze the execution efficiency of the following 16-bit addition sequence: 'MOV A, R2 / ADD A, R4 / MOV R6, A / MOV A, R3 / ADDC A, R5 / MOV R7, A'. What role does ADDC play?",
+        "options": [
+            "ADDC performs signed addition with overflow detection",
+            "ADDC (Add with Carry) adds R5, A, and the Carry flag from the previous ADD, correctly propagating the carry from the lower byte addition into the upper byte — essential for correct 16-bit arithmetic using 8-bit operations",
+            "ADDC clears the carry before adding, ensuring unsigned addition",
+            "ADDC is identical to ADD; the C suffix is a historical notation only"
+        ],
+        "answer": 1
+    },
+    {
+        "question": "Q57. Design an 8051 assembly subroutine to compute the sum of 10 bytes stored in IRAM starting at address 40H, storing the 8-bit result in register A:",
+        "options": [
+            "Use MOVX to access external RAM and accumulate results in B",
+            "MOV R0, #40H (pointer) / MOV R1, #10 (count) / CLR A / LOOP: ADD A, @R0 / INC R0 / DJNZ R1, LOOP / RET — using register indirect with auto-increment and DJNZ loop",
+            "Use 10 separate MOV and ADD instructions with fixed addresses",
+            "Use the MUL AB instruction to speed up the summation"
+        ],
+        "answer": 1
+    },
+    {
+        "question": "Q58. Evaluate the trade-off between using SJMP (Short Jump) and LJMP (Long Jump) in an 8051 program with multiple loops:",
+        "options": [
+            "Always use LJMP for all jumps to ensure correctness",
+            "SJMP uses 2 bytes (compact, for close targets within -128 to +127 bytes); LJMP uses 3 bytes (any address in 64 KB); in ROM-limited systems, preferring SJMP where possible reduces code size; however modern assemblers automatically select the smallest encoding, so the programmer should use symbolic labels and let the assembler optimize",
+            "SJMP and LJMP have identical code sizes",
+            "LJMP is faster than SJMP because it uses a direct address"
+        ],
+        "answer": 1
+    },
+    {
+        "question": "Q59. Critically evaluate the use of bit-addressable instructions (SETB, CLR, CPL, JB, JNB, JBC) compared to byte-level AND/OR masking for I/O port pin control:",
+        "options": [
+            "Byte masking with ANL/ORL is always more efficient than bit instructions",
+            "Bit instructions are more efficient: each operates in a single cycle on one bit without affecting others, whereas byte masking requires a read-modify-write sequence (MOV A, port / ANL A, mask / MOV port, A) using 3 instructions and temporarily loading the accumulator — bit instructions preserve A and execute faster",
+            "Both methods have identical efficiency for all port operations",
+            "Bit instructions are only available for Port 1; byte masking must be used for other ports"
+        ],
+        "answer": 1
+    },
+    {
+        "question": "Q60. Design an 8051 assembly look-up table approach to convert a 4-bit BCD digit (0-9) stored in A to its 7-segment display code. Outline the implementation:",
+        "options": [
+            "Use a sequence of CJNE instructions comparing A to each digit value",
+            "(1) Store 7-segment codes for digits 0-9 in a DB table in code memory at label SEG_TABLE. (2) MOV DPTR, #SEG_TABLE. (3) MOVC A, @A+DPTR — this fetches the correct 7-segment code in a single instruction. Output A to the display port.",
+            "Use MUL AB to compute the segment code mathematically",
+            "Use external RAM to store the table and MOVX for access"
+        ],
+        "answer": 1
+    },
+    {
+        "question": "Q61. How many wires are required for a standard I2C (Inter-Integrated Circuit) bus?",
+        "options": [
+            "1",
+            "2",
+            "3",
+            "4"
+        ],
+        "answer": 1
+    },
+    {
+        "question": "Q62. What is the minimum number of signal lines in a full-duplex SPI communication link?",
+        "options": [
+            "1",
+            "2",
+            "3",
+            "4"
+        ],
+        "answer": 3
+    },
+    {
+        "question": "Q63. What does PCI stand for in computer bus architecture?",
+        "options": [
+            "Programmable Control Interface",
+            "Peripheral Component Interconnect",
+            "Parallel Communication Interface",
+            "Processor Control Interconnect"
+        ],
+        "answer": 1
+    },
+    {
+        "question": "Q64. In I2C communication, what condition on the SDA and SCL lines signals a START condition?",
+        "options": [
+            "SDA goes HIGH while SCL is HIGH",
+            "SDA goes LOW while SCL is HIGH",
+            "SCL goes LOW while SDA is HIGH",
+            "Both SDA and SCL go LOW simultaneously"
+        ],
+        "answer": 1
+    },
+    {
+        "question": "Q65. In I2C protocol, how does the master address a specific slave device on the bus?",
+        "options": [
+            "By toggling the SS line for the desired slave",
+            "By transmitting a 7-bit (or 10-bit) slave address in the first byte after START; the addressed slave acknowledges with an ACK; all other slaves ignore the transaction",
+            "By broadcasting on a separate address bus",
+            "By setting the slave's chip-enable pin HIGH before transmitting"
+        ],
+        "answer": 1
+    },
+    {
+        "question": "Q66. What is the key difference between SPI and I2C in terms of data transfer speed and bus topology?",
+        "options": [
+            "I2C is always faster than SPI",
+            "SPI is typically faster (up to tens of MHz, full-duplex) with dedicated SS per slave; I2C is slower (100 kHz standard, 400 kHz fast, 3.4 MHz high-speed) but uses only 2 wires and supports multi-master with address-based arbitration",
+            "Both protocols operate at identical speeds",
+            "SPI requires more wires but supports fewer devices than I2C"
+        ],
+        "answer": 1
+    },
+    {
+        "question": "Q67. In TIA/EIA-485-A (RS-485) differential signaling, what is the purpose of having a defined voltage threshold for logic levels?",
+        "options": [
+            "To increase the maximum baud rate on the bus",
+            "The differential threshold (+/-200 mV) provides immunity to common-mode noise; signals induced equally on both wires (noise) cancel out, making RS-485 robust in electrically noisy industrial environments",
+            "To limit the number of nodes on the bus",
+            "To define the minimum cable impedance"
+        ],
+        "answer": 1
+    },
+    {
+        "question": "Q68. In SPI communication, what do the terms CPOL (Clock Polarity) and CPHA (Clock Phase) define?",
+        "options": [
+            "The number of clock cycles per data bit",
+            "CPOL defines the idle state of the clock (0=idle LOW, 1=idle HIGH); CPHA defines on which clock edge data is sampled (0=leading edge, 1=trailing edge) — together they define 4 SPI modes (0,0), (0,1), (1,0), (1,1)",
+            "The baud rate and data frame format respectively",
+            "CPOL sets clock frequency; CPHA sets the number of data bits per frame"
+        ],
+        "answer": 1
+    },
+    {
+        "question": "Q69. An I2C slave has address 50H (7-bit). What byte does the master send after START to initiate a READ from this slave?",
+        "options": [
+            "50H",
+            "A0H",
+            "A1H",
+            "51H"
+        ],
+        "answer": 2
+    },
+    {
+        "question": "Q70. An 8051-based system must communicate with an external SPI ADC at 2 MHz. The 8051 clock is 12 MHz. If using software SPI (bit-banging), how many clock cycles does each SPI clock toggle require at minimum?",
+        "options": [
+            "1 cycle",
+            "3 cycles",
+            "6 cycles",
+            "12 cycles"
+        ],
+        "answer": 1
+    },
+    {
+        "question": "Q71. In a TIA/EIA-485-A network, when no driver is transmitting, the bus is in a floating state. What component prevents indeterminate bus voltage causing false data reception?",
+        "options": [
+            "Termination resistor at each end",
+            "Bias resistors — a pull-up on the A (non-inverting) line and a pull-down on the B (inverting) line — ensuring the bus maintains a defined MARK (idle) state when no driver is active",
+            "A common-mode choke on the cable",
+            "An external crystal oscillator for clock recovery"
+        ],
+        "answer": 1
+    },
+    {
+        "question": "Q72. An I2C EEPROM acknowledges with ACK after each byte written. What does the master do during the acknowledge clock pulse to read the ACK?",
+        "options": [
+            "Drives SDA LOW during the 9th clock pulse",
+            "Releases SDA (tri-state/HIGH via pull-up) during the 9th SCL pulse and checks whether the slave pulls SDA LOW (ACK) or leaves it HIGH (NACK)",
+            "Generates an additional START condition",
+            "Toggles SCL twice to confirm ACK receipt"
+        ],
+        "answer": 1
+    },
+    {
+        "question": "Q73. Analyze why I2C requires open-drain drivers with pull-up resistors while SPI uses push-pull (totem-pole) drivers:",
+        "options": [
+            "Open-drain is required for I2C's higher speed; push-pull limits SPI speed",
+            "I2C open-drain with wired-AND allows multiple masters and slaves to drive the same bus without bus contention; any device can pull SDA/SCL LOW. SPI's dedicated SS eliminates bus contention, allowing faster push-pull drivers",
+            "Both protocols use identical driver types; the difference is only in software",
+            "SPI uses open-drain; I2C uses push-pull drivers"
+        ],
+        "answer": 1
+    },
+    {
+        "question": "Q74. Compare the PCI bus with I2C and SPI for microcontroller peripheral interfacing. Why is PCI not used for sensor interfacing in embedded systems?",
+        "options": [
+            "PCI is slower than I2C and SPI",
+            "PCI is a high-speed parallel bus (32/64-bit, hundreds of MB/s) designed for PC card-based peripherals requiring complex host controller hardware; I2C and SPI are simple serial protocols requiring only 2-4 signal lines, minimal hardware, and operate at lower speeds suitable for sensors, EEPROMs, and ADCs in resource-constrained embedded systems",
+            "PCI supports fewer peripherals than I2C",
+            "PCI is only for memory; I2C is for all other peripherals"
+        ],
+        "answer": 1
+    },
+    {
+        "question": "Q75. In I2C multi-master systems, how is bus arbitration handled when two masters attempt simultaneous transmission?",
+        "options": [
+            "Both masters transmit simultaneously; the slave selects the correct master",
+            "I2C uses bitwise wired-AND arbitration: each master simultaneously drives and monitors SDA; if a master drives HIGH but observes LOW (another master's transmission), it immediately loses arbitration, stops transmitting, and waits — the other master continues without any data corruption or bus damage",
+            "The master with the higher I2C address always wins arbitration",
+            "A dedicated arbitration pin selects the active master"
+        ],
+        "answer": 1
+    },
+    {
+        "question": "Q76. Analyze the maximum number of slaves that can be connected to an I2C bus and the practical limit imposed by bus capacitance:",
+        "options": [
+            "Limited to 8 slaves by the protocol specification",
+            "The 7-bit addressing scheme theoretically supports 112 slaves (128 - 16 reserved addresses); however the bus capacitance limit of 400 pF (standard mode) limits practical node count — each device and cable adds capacitance, degrading rise times and limiting speed at high node counts",
+            "Unlimited slaves can be connected as long as each has a unique address",
+            "Maximum is 32 slaves, defined by the I2C specification"
+        ],
+        "answer": 1
+    },
+    {
+        "question": "Q77. Evaluate the best bus protocol (I2C, SPI, or RS-485) for connecting 5 sensor nodes to an 8051 microcontroller located 50 metres away in an industrial cabinet:",
+        "options": [
+            "I2C, because it needs only 2 wires",
+            "TIA/EIA-485-A (RS-485), because I2C and SPI are not designed for long-distance transmission (limited to a few metres by bus capacitance); RS-485 differential signaling supports up to 1200 m with excellent noise immunity in the industrial electrical environment",
+            "SPI, because it is the fastest protocol",
+            "PCI, because it supports the highest data rates"
+        ],
+        "answer": 1
+    },
+    {
+        "question": "Q78. Critically evaluate the trade-off between I2C clock stretching and SPI's fixed-clock architecture in a real-time embedded system:",
+        "options": [
+            "Clock stretching has no impact on real-time system behavior",
+            "I2C clock stretching allows slow slaves to pause communication by holding SCL LOW, which can introduce variable and unbounded latency in the master's time-critical tasks; SPI's fixed master-controlled clock guarantees deterministic timing, making SPI preferable for real-time sensor data acquisition",
+            "SPI clock stretching is more problematic than I2C",
+            "Both protocols have identical timing determinism"
+        ],
+        "answer": 1
+    },
+    {
+        "question": "Q79. Design an 8051-based I2C master to read temperature from an LM75 sensor at address 48H. Outline the complete transaction sequence:",
+        "options": [
+            "Send START, address 48H, read data, send STOP",
+            "(1) Generate START. (2) Send 90H (48H<<1 | 0 = write) wait ACK. (3) Send register pointer 00H (temperature register) wait ACK. (4) Generate REPEATED START. (5) Send 91H (48H<<1 | 1 = read). (6) Read MSB byte, send ACK. (7) Read LSB byte, send NACK. (8) Generate STOP.",
+            "Send STOP first, then START, then address",
+            "Send address 48H directly without START condition"
+        ],
+        "answer": 1
+    },
+    {
+        "question": "Q80. Evaluate whether RS-485 or SPI is more appropriate for a factory automation system where a PLC must communicate with 20 sensor modules mounted on a 200-metre conveyor belt:",
+        "options": [
+            "SPI is preferred because it supports up to 32 slaves with individual SS lines",
+            "RS-485 (TIA/EIA-485-A) is definitively more appropriate: the 200-metre physical distance exceeds SPI's practical board-level range by orders of magnitude; RS-485 multi-drop topology allows 32 unit loads on one twisted pair over 1200 m; SPI would require individual cable runs to each of 20 nodes (21 wires minimum) whereas RS-485 needs only one 2-wire twisted pair",
+            "SPI is better because it is faster than RS-485",
+            "Both are equally appropriate for 200-metre runs"
+        ],
+        "answer": 1
+    },
+    {
+        "question": "Q81. What does CAN stand for in the context of vehicle and industrial networking?",
+        "options": [
+            "Computer Area Network",
+            "Controller Area Network",
+            "Communication Arbitration Network",
+            "Central Automation Node"
+        ],
+        "answer": 1
+    },
+    {
+        "question": "Q82. Which ISO standard defines the CAN bus physical and data link layer specifications?",
+        "options": [
+            "ISO 11898",
+            "ISO 17987",
+            "ISO 15765",
+            "ISO 9141"
+        ],
+        "answer": 0
+    },
+    {
+        "question": "Q83. What is the maximum data payload per frame in the standard CAN (CAN 2.0A/B) protocol?",
+        "options": [
+            "4 bytes",
+            "8 bytes",
+            "16 bytes",
+            "64 bytes"
+        ],
+        "answer": 1
+    },
+    {
+        "question": "Q84. The MODBUS protocol primarily uses which two physical layer standards for serial communication?",
+        "options": [
+            "I2C and SPI",
+            "RS-232 and RS-485 (TIA/EIA-232-F and TIA/EIA-485-A)",
+            "USB and CAN",
+            "LIN and PCI"
+        ],
+        "answer": 1
+    },
+    {
+        "question": "Q85. In CAN bus, how is message priority determined during bus arbitration?",
+        "options": [
+            "Higher ID numbers have higher priority",
+            "Lower CAN ID values have higher priority; CAN uses bitwise non-destructive arbitration — a node transmitting a dominant (0) bit wins over a node transmitting a recessive (1) bit",
+            "Priority is set by the message length (DLC field)",
+            "The node with the fastest clock rate wins arbitration"
+        ],
+        "answer": 1
+    },
+    {
+        "question": "Q86. What is the primary purpose of the LIN (Local Interconnect Network) protocol defined in ISO 17987?",
+        "options": [
+            "To provide a high-speed backbone network in vehicles",
+            "To provide a low-cost, single-wire serial sub-network for non-safety-critical body electronics (windows, mirrors, seats, lighting) where CAN's cost and speed are unnecessary",
+            "To replace CAN in modern automotive designs",
+            "To connect ECUs to the vehicle's infotainment system via USB"
+        ],
+        "answer": 1
+    },
+    {
+        "question": "Q87. In MODBUS RTU, what is the function of the CRC (Cyclic Redundancy Check) appended to each message?",
+        "options": [
+            "To encrypt the message data",
+            "To provide error detection; the receiver independently calculates the CRC and compares it with the received CRC — a mismatch indicates a transmission error and the frame is discarded",
+            "To identify the slave device address",
+            "To indicate the number of data bytes in the message"
+        ],
+        "answer": 1
+    },
+    {
+        "question": "Q88. Which USB descriptor type is transmitted by a device to identify itself to the host during enumeration?",
+        "options": [
+            "Configuration Descriptor only",
+            "The Device Descriptor — it provides VID (Vendor ID), PID (Product ID), device class, and maximum packet size; the host uses this to load the correct driver",
+            "Endpoint Descriptor only",
+            "The String Descriptor identifies the device during enumeration"
+        ],
+        "answer": 1
+    },
+    {
+        "question": "Q89. A CAN message with ID = 0x100 and a message with ID = 0x080 attempt to transmit simultaneously. Which message wins arbitration and why?",
+        "options": [
+            "0x100 wins because it is larger",
+            "0x080 wins because lower ID = higher priority in CAN",
+            "Both messages are corrupted and must be retransmitted",
+            "The message with more data bytes wins"
+        ],
+        "answer": 1
+    },
+    {
+        "question": "Q90. A MODBUS RTU master must read 4 holding registers starting at address 0x0010 from slave device 3. What is the correct Function Code and request frame structure?",
+        "options": [
+            "Slave=03H, FC=01H, Start=0010H, Count=0004H",
+            "Slave=03H, FC=03H (Read Holding Registers), Start=0010H, Count=0004H, CRC",
+            "Slave=03H, FC=06H, Address=0010H, Value=0004H",
+            "Slave=03H, FC=04H, Start=0010H, Count=0004H"
+        ],
+        "answer": 1
+    },
+    {
+        "question": "Q91. In a LIN network, the master node sends a break field to signal the start of a frame. What is the minimum length of the LIN break field?",
+        "options": [
+            "8 bit times",
+            "10 bit times",
+            "13 bit times",
+            "16 bit times"
+        ],
+        "answer": 2
+    },
+    {
+        "question": "Q92. A USB Full Speed device communicates at 12 Mbps. What is the maximum data payload per USB bulk transfer packet?",
+        "options": [
+            "8 bytes",
+            "32 bytes",
+            "64 bytes",
+            "512 bytes"
+        ],
+        "answer": 2
+    },
+    {
+        "question": "Q93. Analyze why CAN uses a differential two-wire bus (CANH/CANL) rather than single-ended signaling for automotive applications:",
+        "options": [
+            "Differential signaling is cheaper than single-ended signaling",
+            "The differential pair provides common-mode noise rejection — electrical noise from ignition systems, alternators, and motors couples equally to both CANH and CANL wires; the receiver detects only the difference, making CAN highly immune to the severe EMI environment of automobiles",
+            "Single-ended CAN would require more wires",
+            "Differential signaling is required only for speeds above 1 Mbps"
+        ],
+        "answer": 1
+    },
+    {
+        "question": "Q94. Compare MODBUS TCP (over Ethernet) and MODBUS RTU (over RS-485) for an industrial SCADA application. What are the key differences?",
+        "options": [
+            "MODBUS TCP is always slower than MODBUS RTU",
+            "MODBUS TCP encapsulates MODBUS frames in TCP/IP (no CRC needed — TCP provides error checking), enables remote access over any IP network (LAN/WAN/Internet), supports higher data rates (100 Mbps Ethernet vs. 115200 bps RS-485), but requires more infrastructure; MODBUS RTU is simpler, lower cost, and ideal for local wired industrial networks up to 1200 m",
+            "MODBUS RTU and MODBUS TCP are identical in network reach",
+            "MODBUS TCP uses RS-485 as its physical layer"
+        ],
+        "answer": 1
+    },
+    {
+        "question": "Q95. Analyze the CAN error confinement mechanism. What prevents a faulty node from permanently disrupting the entire CAN network?",
+        "options": [
+            "A faulty node is physically disconnected by the bus controller",
+            "CAN implements a fault confinement state machine: nodes track Transmit Error Count (TEC) and Receive Error Count (REC). At TEC/REC > 127 the node enters Error Passive (limits retransmissions); at TEC > 255 the node enters Bus Off state (disconnects from bus), preventing a single faulty ECU from halting the entire vehicle network",
+            "Faulty nodes are muted by the bus master for 100 ms",
+            "CAN has no automatic fault confinement; manual reset is required"
+        ],
+        "answer": 1
+    },
+    {
+        "question": "Q96. In a USB host-device system, analyze the role of the USB enumeration process and why it is essential:",
+        "options": [
+            "Enumeration is optional; devices can transmit data immediately after connection",
+            "Enumeration is mandatory: the host resets the device, reads descriptors (Device, Configuration, Interface, Endpoint), assigns a unique address, selects a configuration, and loads the appropriate driver — without enumeration the host cannot identify device capabilities, allocate bandwidth, or communicate correctly",
+            "Enumeration only assigns the device address; driver loading is a separate process",
+            "Enumeration is performed by the device, not the host"
+        ],
+        "answer": 1
+    },
+    {
+        "question": "Q97. Evaluate the most suitable communication protocol (CAN, LIN, USB, MODBUS) for an automotive body control module managing 8 window motors, 4 mirror actuators, and interior lighting:",
+        "options": [
+            "CAN, because it is the fastest automotive protocol",
+            "LIN (ISO 17987), because these are non-safety-critical, low-speed body functions; LIN's single-wire, low-cost, master-slave architecture is purpose-designed for exactly this application, reducing wiring harness cost vs. CAN while providing adequate bandwidth for slow actuator control",
+            "USB, because it supports hot-plugging of actuators",
+            "MODBUS, because it is the industry standard for all actuator control"
+        ],
+        "answer": 1
+    },
+    {
+        "question": "Q98. Critically evaluate the suitability of MODBUS RTU over RS-485 for a new Industrial IoT system that requires remote monitoring via the internet:",
+        "options": [
+            "MODBUS RTU is ideal for IoT because RS-485 can be extended with repeaters",
+            "MODBUS RTU alone is not directly internet-accessible; the system requires a gateway/protocol converter (RS-485 to Ethernet/MODBUS TCP, or to MQTT/HTTP/CoAP) to bridge field-level MODBUS RTU devices to internet-accessible IoT platforms; evaluate using MODBUS TCP directly if Ethernet infrastructure is available at the site",
+            "MODBUS RTU over RS-485 is fully internet-compatible without modification",
+            "MODBUS is not suitable for any IoT application"
+        ],
+        "answer": 1
+    },
+    {
+        "question": "Q99. Design a CAN-based automotive sensor network for an engine control unit (ECU) with the following nodes: engine temperature sensor, throttle position sensor, and fuel injector controller. Assign message priorities:",
+        "options": [
+            "Assign equal priority to all nodes; CAN handles fairness automatically",
+            "Assign lowest CAN ID (highest priority) to fuel injector controller (safety-critical, time-sensitive actuation), medium ID to throttle position (frequent, time-sensitive input), highest ID (lowest priority) to engine temperature (slow-changing, less time-critical); configure all nodes at 500 kbps ISO 11898 High-Speed CAN",
+            "Assign random IDs; priority can be changed in software at runtime",
+            "Use LIN instead of CAN for engine control functions"
+        ],
+        "answer": 1
+    },
+    {
+        "question": "Q100. Evaluate the impact of using CAN FD (Flexible Data Rate, ISO 11898-1:2015) over Classical CAN for a next-generation vehicle gateway ECU:",
+        "options": [
+            "CAN FD offers no improvement over Classical CAN for gateway applications",
+            "CAN FD provides two major advantages: (1) Data phase bit rate up to 8 Mbps (vs. 1 Mbps max for Classical CAN), enabling faster transmission; (2) Payload up to 64 bytes per frame (vs. 8 bytes), reducing frame overhead for larger data like firmware updates, camera data, or multi-sensor aggregation — making CAN FD ideal for data-intensive next-generation automotive applications while maintaining backward compatibility infrastructure",
+            "CAN FD is slower than Classical CAN due to additional overhead",
+            "CAN FD requires completely new physical layer hardware incompatible with existing CAN networks"
+        ],
+        "answer": 1
+    },
+    {
+        "question": "1. A low-power IoT device requires minimal decoding complexity and predictable execution. Which RISC feature most directly supports lower power consumption?",
+        "options": [
+            "Variable-length instructions",
+            "Microprogrammed execution",
+            "Simple instruction formats",
+            "Complex addressing modes"
+        ],
+        "answer": 2
+    },
+    {
+        "question": "2. In a deeply pipelined RISC processor, execution stalls occur when an instruction depends on the result of a previous one. This situation is known as:",
+        "options": [
+            "Structural hazard",
+            "Data hazard",
+            "Instruction miss",
+            "Cache conflict"
+        ],
+        "answer": 1
+    },
+    {
+        "question": "3. The Berkeley RISC philosophy emphasizes shifting complexity away from hardware. Which architectural choice reflects this idea?",
+        "options": [
+            "Multiple instruction formats",
+            "Load–store design",
+            "Microcoded control",
+            "Implicit operands"
+        ],
+        "answer": 1
+    },
+    {
+        "question": "4. Register windows in RISC processors mainly improve performance during:",
+        "options": [
+            "Loop execution",
+            "Arithmetic operations",
+            "Procedure calls",
+            "Interrupt handling"
+        ],
+        "answer": 2
+    },
+    {
+        "question": "5. When a RISC processor runs out of available register windows due to excessive nesting, which event occurs?",
+        "options": [
+            "Cache miss",
+            "Window overflow",
+            "Instruction rollback",
+            "Pipeline flush"
+        ],
+        "answer": 1
+    },
+    {
+        "question": "6. Which technique allows a RISC processor to reduce the delay caused by branch instructions?",
+        "options": [
+            "Operand forwarding",
+            "Branch prediction",
+            "Register renaming",
+            "Cache preloading"
+        ],
+        "answer": 1
+    },
+    {
+        "question": "7. To sustain throughput in the presence of control hazards, RISC processors rely heavily on:",
+        "options": [
+            "Large caches",
+            "Hazard detection logic",
+            "Hardware interrupts",
+            "Microcoded sequencing"
+        ],
+        "answer": 1
+    },
+    {
+        "question": "8. ARM processors allow arithmetic operations to include shift operations on operands. This capability is provided by:",
+        "options": [
+            "Separate shift unit",
+            "Instruction fusion",
+            "Embedded barrel shifter",
+            "Shift register bank"
+        ],
+        "answer": 2
+    },
+    {
+        "question": "9. In ARM, an addressing scheme where the base register is modified before memory access is called:",
+        "options": [
+            "Immediate addressing",
+            "Pre-indexed addressing",
+            "Post-indexed addressing",
+            "Register direct"
+        ],
+        "answer": 1
+    },
+    {
+        "question": "10. Compilers for ARM sometimes schedule instructions in specific slots to minimize branch penalties. This technique is known as:",
+        "options": [
+            "Instruction folding",
+            "Delayed branching",
+            "Loop unrolling",
+            "Prefetch alignment"
+        ],
+        "answer": 1
+    },
+    {
+        "question": "11. A sequence of dependent instructions executes slowly in a pipelined RISC CPU. The most likely cause is:",
+        "options": [
+            "Instruction cache miss",
+            "Operand dependency",
+            "Opcode mismatch",
+            "Window underflow"
+        ],
+        "answer": 1
+    },
+    {
+        "question": "12. Conditional execution in ARM reduces overhead primarily by:",
+        "options": [
+            "Eliminating stack usage",
+            "Avoiding unnecessary branches",
+            "Increasing pipeline depth",
+            "Reducing memory latency"
+        ],
+        "answer": 1
+    },
+    {
+        "question": "13. After executing a branch-with-link instruction in ARM, the return address is stored in:",
+        "options": [
+            "Program Counter",
+            "Stack Pointer",
+            "Link Register",
+            "Status Register"
+        ],
+        "answer": 2
+    },
+    {
+        "question": "14. Branch prediction errors are more common in ARM programs containing:",
+        "options": [
+            "Simple loops",
+            "Deeply nested conditions",
+            "Straight-line code",
+            "Arithmetic sequences"
+        ],
+        "answer": 1
+    },
+    {
+        "question": "15. Which statement best represents the load–store principle of RISC architectures?",
+        "options": [
+            "All instructions can access memory",
+            "Only arithmetic instructions access memory",
+            "Only load and store access memory",
+            "Memory access is implicit"
+        ],
+        "answer": 2
+    },
+    {
+        "question": "16. To reduce delays caused by slow main memory, modern RISC processors commonly include:",
+        "options": [
+            "Wider buses",
+            "Integrated cache memory",
+            "Microcode engines",
+            "Variable opcodes"
+        ],
+        "answer": 1
+    },
+    {
+        "question": "17. Passing parameters through registers instead of memory is most efficiently supported by:",
+        "options": [
+            "Stack frames",
+            "Register windows",
+            "Address registers",
+            "Immediate operands"
+        ],
+        "answer": 1
+    },
+    {
+        "question": "18. Which method specifically aims to reduce the performance cost of branch instructions in pipelines?",
+        "options": [
+            "Superscalar execution",
+            "Delayed branching",
+            "Register allocation",
+            "Instruction caching"
+        ],
+        "answer": 1
+    },
+    {
+        "question": "19. ARM instructions evaluate condition codes stored in which register?",
+        "options": [
+            "PC",
+            "SP",
+            "CPSR",
+            "LR"
+        ],
+        "answer": 2
+    },
+    {
+        "question": "20. Combining shifting with arithmetic operations in ARM primarily results in:",
+        "options": [
+            "Larger instruction size",
+            "Reduced instruction count",
+            "Increased register usage",
+            "Slower execution"
+        ],
+        "answer": 1
+    },
+    {
+        "question": "21. Which execution property is most characteristic of RISC processors?",
+        "options": [
+            "Multi-cycle instructions",
+            "Uniform instruction length",
+            "Implicit memory operands",
+            "Complex opcode decoding"
+        ],
+        "answer": 1
+    },
+    {
+        "question": "22. In ARM, loop control is typically implemented using:",
+        "options": [
+            "Load instructions",
+            "Arithmetic instructions",
+            "Branch instructions",
+            "Software interrupts"
+        ],
+        "answer": 2
+    },
+    {
+        "question": "23. When a branch is incorrectly predicted in a RISC pipeline, the processor must:",
+        "options": [
+            "Re-execute the branch",
+            "Flush the pipeline",
+            "Reload registers",
+            "Reset the PC"
+        ],
+        "answer": 1
+    },
+    {
+        "question": "24. Instructions that transfer data between registers and memory in ARM belong to:",
+        "options": [
+            "Control group",
+            "Arithmetic group",
+            "Load/store group",
+            "Shift group"
+        ],
+        "answer": 2
+    },
+    {
+        "question": "25. A major benefit of having fewer instruction formats in ARM is:",
+        "options": [
+            "Increased code size",
+            "Simplified decoding logic",
+            "Higher clock frequency",
+            "More addressing modes"
+        ],
+        "answer": 1
+    },
+    {
+        "question": "26. Single-cycle execution in RISC is enabled primarily by:",
+        "options": [
+            "Microprogramming",
+            "Hardwired control logic",
+            "Variable instruction width",
+            "Multilevel decoding"
+        ],
+        "answer": 1
+    },
+    {
+        "question": "27. As ARM pipelines become deeper, which aspect becomes increasingly challenging?",
+        "options": [
+            "Register addressing",
+            "Hazard handling and prediction",
+            "Memory alignment",
+            "Instruction encoding"
+        ],
+        "answer": 1
+    },
+    {
+        "question": "28. Which ARM feature allows instructions to execute without explicit branch instructions?",
+        "options": [
+            "Load/store separation",
+            "Conditional execution",
+            "Immediate operands",
+            "Register renaming"
+        ],
+        "answer": 1
+    },
+    {
+        "question": "29. Why do RISC systems depend heavily on compiler optimization?",
+        "options": [
+            "Hardware performs minimal scheduling",
+            "Instructions are complex",
+            "Memory is slow",
+            "Registers are limited"
+        ],
+        "answer": 0
+    },
+    {
+        "question": "30. Instruction throughput in a RISC processor is most affected by:",
+        "options": [
+            "Opcode size",
+            "Number of addressing modes",
+            "Pipeline efficiency",
+            "Bus architecture"
+        ],
+        "answer": 2
+    },
+    {
+        "question": "31. In ARM assembly, instructions LDR and STR are used to:",
+        "options": [
+            "Perform arithmetic",
+            "Modify flags",
+            "Access memory",
+            "Control branching"
+        ],
+        "answer": 2
+    },
+    {
+        "question": "32. When register windows overflow, the processor typically:",
+        "options": [
+            "Halts execution",
+            "Saves registers to memory",
+            "Disables interrupts",
+            "Flushes cache"
+        ],
+        "answer": 1
+    },
+    {
+        "question": "33. Uniform instruction length in RISC helps primarily by:",
+        "options": [
+            "Reducing power usage",
+            "Simplifying instruction fetch",
+            "Increasing cache misses",
+            "Expanding opcode space"
+        ],
+        "answer": 1
+    },
+    {
+        "question": "34. In ARM architecture, the Program Counter always contains:",
+        "options": [
+            "Previous instruction address",
+            "Stack base address",
+            "Address of next instruction",
+            "Return address"
+        ],
+        "answer": 2
+    },
+    {
+        "question": "35. When a RISC instruction accesses memory, it usually performs which action?",
+        "options": [
+            "Compute and store",
+            "Load or store only",
+            "Fetch and execute",
+            "Modify multiple operands"
+        ],
+        "answer": 1
+    },
+    {
+        "question": "36. Additional instructions generated by a RISC compiler to resolve dependencies mainly address:",
+        "options": [
+            "Structural hazards",
+            "Data hazards",
+            "Power hazards",
+            "Cache hazards"
+        ],
+        "answer": 1
+    },
+    {
+        "question": "37. Register windows reduce overhead by minimizing:",
+        "options": [
+            "Branch penalties",
+            "Register save/restore operations",
+            "Instruction decoding",
+            "Cache invalidation"
+        ],
+        "answer": 1
+    },
+    {
+        "question": "38. To add a value shifted left by two bits in ARM, the most efficient approach is:",
+        "options": [
+            "Shift then add",
+            "Use ADD with shifted operand",
+            "Use multiplication",
+            "Store intermediate result"
+        ],
+        "answer": 1
+    },
+    {
+        "question": "39. Pipelining works more effectively in RISC than CISC because of:",
+        "options": [
+            "Higher clock speed",
+            "Uniform instruction format",
+            "Larger register sets",
+            "Shorter programs"
+        ],
+        "answer": 1
+    },
+    {
+        "question": "40. Reducing the number of addressing modes in RISC primarily helps to:",
+        "options": [
+            "Increase cache efficiency",
+            "Simplify instruction decoding",
+            "Improve multitasking",
+            "Expand memory access"
+        ],
+        "answer": 1
+    },
+    {
+        "question": "41. In ARM, which register stores the return address from a subroutine?",
+        "options": [
+            "R0",
+            "SP",
+            "LR",
+            "PC"
+        ],
+        "answer": 2
+    },
+    {
+        "question": "42. The main advantage of separating memory access from ALU operations is:",
+        "options": [
+            "Reduced instruction size",
+            "Faster and predictable execution",
+            "Improved floating-point support",
+            "Increased parallelism"
+        ],
+        "answer": 1
+    },
+    {
+        "question": "43. Pipeline bubbles primarily cause:",
+        "options": [
+            "Permanent slowdown",
+            "Temporary execution stalls",
+            "Cache corruption",
+            "Instruction reordering"
+        ],
+        "answer": 1
+    },
+    {
+        "question": "44. Which ARM instruction is typically used for an unconditional jump?",
+        "options": [
+            "CMP",
+            "MOV",
+            "B",
+            "STR"
+        ],
+        "answer": 2
+    },
+    {
+        "question": "45. Having many general-purpose registers in RISC mainly reduces:",
+        "options": [
+            "Cache usage",
+            "Stack memory operations",
+            "Instruction count",
+            "Branch frequency"
+        ],
+        "answer": 1
+    },
+    {
+        "question": "46. ARM’s barrel shifter improves performance by:",
+        "options": [
+            "Executing shifts separately",
+            "Combining shifts with ALU ops",
+            "Reducing opcode size",
+            "Increasing register count"
+        ],
+        "answer": 1
+    },
+    {
+        "question": "47. The term “load/store architecture” implies that:",
+        "options": [
+            "All instructions access memory",
+            "Only specific instructions access memory",
+            "Memory is accessed implicitly",
+            "Instructions are memory-oriented"
+        ],
+        "answer": 1
+    },
+    {
+        "question": "48. Which option is NOT a typical RISC characteristic?",
+        "options": [
+            "Simple instruction formats",
+            "Multi-cycle complex instructions",
+            "Pipelined execution",
+            "Load/store operations"
+        ],
+        "answer": 1
+    },
+    {
+        "question": "49. An incorrect branch destination in ARM is most likely caused by an error in:",
+        "options": [
+            "CPSR",
+            "PC",
+            "SP",
+            "R1"
+        ],
+        "answer": 1
+    },
+    {
+        "question": "50. When branch prediction fails, the processor must:",
+        "options": [
+            "Restart the program",
+            "Flush wrong-path instructions",
+            "Disable prediction",
+            "Halt execution"
+        ],
+        "answer": 1
+    },
+    {
+        "question": "1. [Architectural Features] A processor design emphasizes parallel execution, pipelining, and cache memory to improve overall performance. Which architectural goal is mainly achieved by these features?",
+        "options": [
+            "Reduced instruction set",
+            "Increased throughput",
+            "Simplified instruction decoding",
+            "Lower memory capacity"
+        ],
+        "answer": 1
+    },
+    {
+        "question": "2. [Architectural Features] In modern processors, separating control logic from datapath helps designers optimize performance and scalability. This separation mainly improves:",
+        "options": [
+            "Instruction length",
+            "Power dissipation",
+            "Design modularity",
+            "Clock skew"
+        ],
+        "answer": 2
+    },
+    {
+        "question": "3. [Register Organization – i386 / i486 / Pentium] The i386 introduced 32-bit general-purpose registers, extending earlier 16-bit registers. What was the key benefit of this change?",
+        "options": [
+            "Reduced instruction count",
+            "Larger addressable memory and data width",
+            "Simpler instruction formats",
+            "Faster I/O operations"
+        ],
+        "answer": 1
+    },
+    {
+        "question": "4. [Register Organization – i386 / i486 / Pentium] Compared to the i386, the i486 integrates an on-chip cache and pipeline stages. How does this architectural enhancement affect instruction execution?",
+        "options": [
+            "Increases instruction length",
+            "Reduces execution latency",
+            "Eliminates control hazards",
+            "Removes need for registers"
+        ],
+        "answer": 1
+    },
+    {
+        "question": "5. [Register Organization – i386 / i486 / Pentium] The Pentium processor introduced separate instruction and data caches. Which architectural principle does this most closely resemble?",
+        "options": [
+            "Von Neumann model",
+            "Modified Harvard architecture",
+            "Stack-based architecture",
+            "Microprogrammed control"
+        ],
+        "answer": 1
+    },
+    {
+        "question": "6. [Register Organization – i386 / i486 / Pentium] While i386 and i486 use a single execution pipeline, the Pentium introduced dual pipelines. What was the primary purpose of this change?",
+        "options": [
+            "To increase clock frequency",
+            "To allow superscalar execution",
+            "To reduce register size",
+            "To simplify decoding"
+        ],
+        "answer": 1
+    },
+    {
+        "question": "7. [Blocks of Arduino] An Arduino board contains a microcontroller, power unit, and I/O interfaces. Which block is responsible for executing the user program?",
+        "options": [
+            "Power regulator",
+            "Clock oscillator",
+            "Microcontroller",
+            "USB interface"
+        ],
+        "answer": 2
+    },
+    {
+        "question": "8. [Blocks of Arduino] The clock oscillator in an Arduino board plays a crucial role in system operation. Its primary function is to:",
+        "options": [
+            "Store program instructions",
+            "Generate timing signals for execution",
+            "Convert analog signals to digital",
+            "Supply regulated voltage"
+        ],
+        "answer": 1
+    },
+    {
+        "question": "9. [Blocks of Arduino] Arduino supports both analog and digital pins. Which internal block enables reading analog sensor values?",
+        "options": [
+            "GPIO controller",
+            "UART module",
+            "ADC (Analog-to-Digital Converter)",
+            "Timer unit"
+        ],
+        "answer": 2
+    },
+    {
+        "question": "10. [Blocks of Arduino] The USB-to-serial interface on an Arduino board is mainly used to:",
+        "options": [
+            "Power external sensors",
+            "Communicate with the PC for programming",
+            "Increase processing speed",
+            "Control memory access"
+        ],
+        "answer": 1
+    },
+    {
+        "question": "11. [Von Neumann Model] In the Von Neumann architecture, both data and instructions share the same memory and bus. What major limitation arises from this design?",
+        "options": [
+            "Increased hardware complexity",
+            "Von Neumann bottleneck",
+            "Limited instruction set",
+            "Reduced memory size"
+        ],
+        "answer": 1
+    },
+    {
+        "question": "12. [Von Neumann Model] A system based on the Von Neumann model experiences reduced performance when instruction fetch and data access occur simultaneously. This issue is due to:",
+        "options": [
+            "Limited registers",
+            "Shared communication path",
+            "Slow ALU operation",
+            "Absence of cache"
+        ],
+        "answer": 1
+    },
+    {
+        "question": "13. [Von Neumann Model] Despite its limitations, the Von Neumann architecture is widely used because it offers:",
+        "options": [
+            "Separate memory for data and instructions",
+            "Simple and flexible design",
+            "Faster parallel execution",
+            "Zero control hazards"
+        ],
+        "answer": 1
+    },
+    {
+        "question": "14. [Harvard Architecture] In Harvard architecture, instruction memory and data memory are physically separate. What is the primary advantage of this approach?",
+        "options": [
+            "Reduced hardware cost",
+            "Simultaneous instruction and data access",
+            "Easier programming model",
+            "Smaller instruction size"
+        ],
+        "answer": 1
+    },
+    {
+        "question": "15. [Harvard Architecture] Many modern microcontrollers use a modified Harvard architecture rather than pure Harvard. Why is this modification useful?",
+        "options": [
+            "Eliminates need for cache",
+            "Allows limited sharing between memories",
+            "Removes instruction pipeline",
+            "Increases instruction length"
+        ],
+        "answer": 1
+    },
+    {
+        "question": "16. [Harvard vs Von Neumann] A designer selects Harvard architecture for a real-time embedded system. Which requirement most strongly supports this decision?",
+        "options": [
+            "High program memory reuse",
+            "Predictable and fast execution",
+            "Complex instruction decoding",
+            "Large secondary storage"
+        ],
+        "answer": 1
+    },
+    {
+        "question": "17. [Harvard vs Von Neumann] Compared to Von Neumann architecture, Harvard architecture generally offers better performance because it:",
+        "options": [
+            "Uses fewer registers",
+            "Allows parallel memory access",
+            "Reduces instruction count",
+            "Uses microcode"
+        ],
+        "answer": 1
+    },
+    {
+        "question": "18. [Architectural Features] Cache memory is introduced between the CPU and main memory in most processors. Its primary purpose is to:",
+        "options": [
+            "Increase storage capacity",
+            "Reduce average memory access time",
+            "Replace registers",
+            "Eliminate pipelines"
+        ],
+        "answer": 1
+    },
+    {
+        "question": "19. [Architectural Features] Pipelining improves processor performance mainly by:",
+        "options": [
+            "Reducing instruction size",
+            "Executing multiple instruction stages in parallel",
+            "Increasing memory bandwidth",
+            "Removing data hazards"
+        ],
+        "answer": 1
+    },
+    {
+        "question": "20. [Integrated Concepts] An Arduino-based system internally resembles which architectural model most closely?",
+        "options": [
+            "Pure Von Neumann",
+            "Pure Harvard",
+            "Modified Harvard",
+            "Stack-based"
+        ],
+        "answer": 2
+    },
+    {
+        "question": "1. ARM-based microcontrollers such as those in the STM32 and LPC families are widely used in embedded systems. Which architectural feature mainly contributes to their low power consumption?",
+        "options": [
+            "Variable-length instructions",
+            "Simple RISC instruction pipeline",
+            "Microcoded execution",
+            "Multiple data buses"
+        ],
+        "answer": 1
+    },
+    {
+        "question": "2. In ARM processors, general-purpose registers are uniformly accessible for most operations. What is the primary benefit of this register organization?",
+        "options": [
+            "Reduced instruction memory",
+            "Faster operand access",
+            "Elimination of addressing modes",
+            "Automatic stack handling"
+        ],
+        "answer": 1
+    },
+    {
+        "question": "3. An ARM core provides registers R0–R12 for general use. Which register is typically dedicated as the stack pointer?",
+        "options": [
+            "R12",
+            "R13",
+            "R14",
+            "R15"
+        ],
+        "answer": 1
+    },
+    {
+        "question": "4. In an ARM processor, R14 is commonly used during subroutine calls. What role does this register play?",
+        "options": [
+            "Stores processor status",
+            "Holds base address of data",
+            "Saves return address",
+            "Acts as instruction counter"
+        ],
+        "answer": 2
+    },
+    {
+        "question": "5. The ARM Program Counter (PC) behaves differently compared to many other processors. What does the PC normally contain during execution?",
+        "options": [
+            "Address of current instruction",
+            "Address of previous instruction",
+            "Address of next instruction",
+            "Address of last branch target"
+        ],
+        "answer": 2
+    },
+    {
+        "question": "6. ARM instruction sets are designed so that most instructions can execute conditionally. Which hardware element enables this feature?",
+        "options": [
+            "Barrel shifter",
+            "CPSR (Current Program Status Register)",
+            "Stack pointer",
+            "Instruction cache"
+        ],
+        "answer": 1
+    },
+    {
+        "question": "7. A programmer uses ARM conditional execution to avoid short branches. What is the main advantage of this approach?",
+        "options": [
+            "Reduced memory usage",
+            "Reduced number of branch instructions",
+            "Higher clock frequency",
+            "Larger instruction width"
+        ],
+        "answer": 1
+    },
+    {
+        "question": "8. ARM instructions like ADD, SUB, and MOV are classified under which instruction category?",
+        "options": [
+            "Load–store instructions",
+            "Data-processing instructions",
+            "Branch instructions",
+            "System control instructions"
+        ],
+        "answer": 1
+    },
+    {
+        "question": "9. In ARM architecture, which instruction type is exclusively responsible for accessing memory?",
+        "options": [
+            "Arithmetic instructions",
+            "Logical instructions",
+            "Load–store instructions",
+            "Branch instructions"
+        ],
+        "answer": 2
+    },
+    {
+        "question": "10. An ARM processor executes LDR R1, [R2]. What operation does this instruction perform?",
+        "options": [
+            "Stores R1 into memory",
+            "Loads memory content into R1",
+            "Adds R1 and R2",
+            "Branches to address in R2"
+        ],
+        "answer": 1
+    },
+    {
+        "question": "11. ARM processors include a built-in shift mechanism that works with data-processing instructions. What is the main advantage of this feature?",
+        "options": [
+            "Larger register file",
+            "Separate shift instructions eliminated",
+            "Faster memory access",
+            "Reduced pipeline stages"
+        ],
+        "answer": 1
+    },
+    {
+        "question": "12. An instruction like ADD R0, R1, R2, LSL #2 uses ARM’s built-in shifter. What does this instruction achieve?",
+        "options": [
+            "Adds R1 and R2, then shifts result",
+            "Shifts R1 before addition",
+            "Shifts R2 left before addition",
+            "Performs only a shift operation"
+        ],
+        "answer": 2
+    },
+    {
+        "question": "13. Which shift operation in ARM is typically used for fast multiplication by powers of two?",
+        "options": [
+            "LSR",
+            "ASR",
+            "ROR",
+            "LSL"
+        ],
+        "answer": 3
+    },
+    {
+        "question": "14. In ARM, an arithmetic shift right (ASR) differs from logical shift right (LSR) because ASR:",
+        "options": [
+            "Always inserts zeros",
+            "Rotates bits",
+            "Preserves sign bit",
+            "Works only on immediate values"
+        ],
+        "answer": 2
+    },
+    {
+        "question": "15. ARM branch instructions alter the normal sequential flow of execution. Which instruction is used for an unconditional jump?",
+        "options": [
+            "CMP",
+            "MOV",
+            "B",
+            "BL"
+        ],
+        "answer": 2
+    },
+    {
+        "question": "16. The ARM BL instruction is commonly used in subroutine calls. What additional operation does it perform compared to B?",
+        "options": [
+            "Clears flags",
+            "Updates stack pointer",
+            "Saves return address",
+            "Flushes pipeline"
+        ],
+        "answer": 2
+    },
+    {
+        "question": "17. When an ARM branch instruction is executed, why is the pipeline typically flushed?",
+        "options": [
+            "To save power",
+            "To clear registers",
+            "To discard wrongly fetched instructions",
+            "To reload cache"
+        ],
+        "answer": 2
+    },
+    {
+        "question": "18. A conditional branch in ARM depends on which factor?",
+        "options": [
+            "Memory address",
+            "Operand value",
+            "Condition flags",
+            "Instruction length"
+        ],
+        "answer": 2
+    },
+    {
+        "question": "19. In STM32-based ARM Cortex-M devices, the Thumb instruction set is commonly used. What is its key advantage?",
+        "options": [
+            "Larger instruction set",
+            "Reduced code size",
+            "Faster floating-point execution",
+            "More registers"
+        ],
+        "answer": 1
+    },
+    {
+        "question": "20. ARM processors follow a load–store architecture. How does this influence instruction execution?",
+        "options": [
+            "All instructions access memory",
+            "Arithmetic operates only on registers",
+            "Memory access is implicit",
+            "Registers are optional"
+        ],
+        "answer": 1
+    },
+    {
+        "question": "21. Which ARM register holds the processor status flags such as Zero, Carry, and Negative?",
+        "options": [
+            "PC",
+            "LR",
+            "CPSR",
+            "SP"
+        ],
+        "answer": 2
+    },
+    {
+        "question": "22. In ARM architecture, why are most instructions fixed in length?",
+        "options": [
+            "To increase opcode density",
+            "To simplify instruction decoding",
+            "To reduce register usage",
+            "To support variable pipelines"
+        ],
+        "answer": 1
+    },
+    {
+        "question": "23. A programmer uses ARM conditional execution to implement short decision logic. What hazard does this technique mainly reduce?",
+        "options": [
+            "Data hazard",
+            "Structural hazard",
+            "Control hazard",
+            "Memory hazard"
+        ],
+        "answer": 2
+    },
+    {
+        "question": "24. Which ARM addressing mode allows automatic update of the base register after memory access?",
+        "options": [
+            "Immediate addressing",
+            "Register addressing",
+            "Pre-indexed addressing",
+            "Post-indexed addressing"
+        ],
+        "answer": 3
+    },
+    {
+        "question": "25. In ARM processors, why is the link register preferred over stack usage for subroutine returns?",
+        "options": [
+            "Stack is slower than registers",
+            "Stack pointer is read-only",
+            "Link register reduces memory access",
+            "Stack cannot store addresses"
+        ],
+        "answer": 2
+    },
+    {
+        "question": "26. ARM processors commonly used in embedded systems belong to which architectural class?",
+        "options": [
+            "CISC",
+            "VLIW",
+            "RISC",
+            "SIMD"
+        ],
+        "answer": 2
+    },
+    {
+        "question": "27. Which ARM instruction is typically used to compare two registers without storing the result?",
+        "options": [
+            "SUB",
+            "CMP",
+            "MOV",
+            "TST"
+        ],
+        "answer": 1
+    },
+    {
+        "question": "28. The built-in barrel shifter in ARM operates during which stage of instruction execution?",
+        "options": [
+            "Memory access stage",
+            "Write-back stage",
+            "ALU operation stage",
+            "Instruction fetch stage"
+        ],
+        "answer": 2
+    },
+    {
+        "question": "29. In ARM, why is branch prediction important in deeply pipelined cores?",
+        "options": [
+            "To reduce memory usage",
+            "To minimize pipeline stalls",
+            "To simplify instruction decoding",
+            "To increase register count"
+        ],
+        "answer": 1
+    },
+    {
+        "question": "30. ARM-based microcontrollers such as STM32 and LPC are preferred for real-time control mainly because they offer:",
+        "options": [
+            "Complex instruction formats",
+            "Predictable instruction execution",
+            "Large secondary storage",
+            "High-level language execution"
+        ],
+        "answer": 1
+    }
+]
